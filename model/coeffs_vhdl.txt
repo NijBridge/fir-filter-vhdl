@@ -1,0 +1,18 @@
+constant COEFFS : coeff_array := (
+  0 => to_signed(-42, 16),
+  1 => to_signed(-177, 16),
+  2 => to_signed(-406, 16),
+  3 => to_signed(-352, 16),
+  4 => to_signed(669, 16),
+  5 => to_signed(2961, 16),
+  6 => to_signed(5846, 16),
+  7 => to_signed(7885, 16),
+  8 => to_signed(7885, 16),
+  9 => to_signed(5846, 16),
+  10 => to_signed(2961, 16),
+  11 => to_signed(669, 16),
+  12 => to_signed(-352, 16),
+  13 => to_signed(-406, 16),
+  14 => to_signed(-177, 16),
+  15 => to_signed(-42, 16)
+);
