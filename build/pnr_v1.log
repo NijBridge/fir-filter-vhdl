@@ -1,0 +1,392 @@
+
+
+Info: Logic utilisation before packing:
+Info:     Total LUT4s:      1209/24288     4%
+Info:         logic LUTs:   1147/24288     4%
+Info:         carry LUTs:     62/24288     0%
+Info:           RAM LUTs:      0/ 3036     0%
+Info:          RAMW LUTs:      0/ 6072     0%
+
+Info:      Total DFFs:       272/24288     1%
+
+Info: Packing IOs..
+Info: Packing constants..
+Info: Packing carries...
+Info: Packing LUTs...
+Info: Packing LUT5-7s...
+Info: Packing FFs...
+Info:     16 FFs paired with LUTs.
+Info: Generating derived timing constraints...
+Info: Promoting globals...
+Info:     promoting clock net clk$TRELLIS_IO_IN to global network
+Info: Checksum: 0x2f879b92
+
+Info: Device utilisation:
+Info: 	          TRELLIS_IO:      33/    197    16%
+Info: 	                DCCA:       1/     56     1%
+Info: 	              DP16KD:       0/     56     0%
+Info: 	          MULT18X18D:      16/     28    57%
+Info: 	              ALU54B:       0/     14     0%
+Info: 	             EHXPLLL:       0/      2     0%
+Info: 	             EXTREFB:       0/      1     0%
+Info: 	           PCSCLKDIV:       0/      2     0%
+Info: 	             IOLOGIC:       0/    128     0%
+Info: 	            SIOLOGIC:       0/     69     0%
+Info: 	                 GSR:       0/      1     0%
+Info: 	               JTAGG:       0/      1     0%
+Info: 	                OSCG:       0/      1     0%
+Info: 	               SEDGA:       0/      1     0%
+Info: 	                 DTR:       0/      1     0%
+Info: 	             USRMCLK:       0/      1     0%
+Info: 	             CLKDIVF:       0/      4     0%
+Info: 	           ECLKSYNCB:       0/     10     0%
+Info: 	             DLLDELD:       0/      8     0%
+Info: 	              DDRDLL:       0/      4     0%
+Info: 	             DQSBUFM:       0/      8     0%
+Info: 	     TRELLIS_ECLKBUF:       0/      8     0%
+Info: 	        ECLKBRIDGECS:       0/      2     0%
+Info: 	                DCSC:       0/      2     0%
+Info: 	                 GND:       1/      1   100%
+Info: 	          TRELLIS_FF:     272/  24288     1%
+Info: 	                 VCC:       1/      1   100%
+Info: 	        TRELLIS_COMB:    1221/  24288     5%
+Info: 	        TRELLIS_RAMW:       0/   3036     0%
+
+Info: Placed 2 cells based on constraints.
+Info: Creating initial analytic placement for 1024 cells, random placement wirelen = 89023.
+Info:     at initial placer iter 0, wirelen = 1587
+Info:     at initial placer iter 1, wirelen = 1520
+Info:     at initial placer iter 2, wirelen = 1477
+Info:     at initial placer iter 3, wirelen = 1491
+Info: Running main analytical placer, max placement attempts per cell = 298378.
+Info:     at iteration #1, type ALL: wirelen solved = 1519, spread = 19681, legal = 23624; time = 0.04s
+Info:     at iteration #2, type ALL: wirelen solved = 1483, spread = 19154, legal = 20363; time = 0.03s
+Info:     at iteration #3, type ALL: wirelen solved = 1507, spread = 19602, legal = 21157; time = 0.03s
+Info:     at iteration #4, type ALL: wirelen solved = 1790, spread = 18649, legal = 19552; time = 0.03s
+Info:     at iteration #5, type ALL: wirelen solved = 1757, spread = 18543, legal = 18816; time = 0.03s
+Info:     at iteration #6, type ALL: wirelen solved = 1887, spread = 18715, legal = 19286; time = 0.03s
+Info:     at iteration #7, type ALL: wirelen solved = 2013, spread = 18874, legal = 19543; time = 0.03s
+Info:     at iteration #8, type ALL: wirelen solved = 2215, spread = 18638, legal = 19466; time = 0.03s
+Info:     at iteration #9, type ALL: wirelen solved = 2203, spread = 18281, legal = 18878; time = 0.03s
+Info:     at iteration #10, type ALL: wirelen solved = 2442, spread = 18535, legal = 19138; time = 0.03s
+Info: HeAP Placer Time: 0.57s
+Info:   of which solving equations: 0.32s
+Info:   of which spreading cells: 0.05s
+Info:   of which strict legalisation: 0.02s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 2956, wirelen = 18816
+Info:   at iteration #5: temp = 0.000000, timing cost = 2055, wirelen = 11287
+Info:   at iteration #10: temp = 0.000000, timing cost = 1868, wirelen = 10559
+Info:   at iteration #15: temp = 0.000000, timing cost = 1986, wirelen = 10475
+Info:   at iteration #19: temp = 0.000000, timing cost = 1938, wirelen = 10379 
+Info: SA placement time 2.24s
+
+Info: Max frequency for clock '$glbnet$clk$TRELLIS_IO_IN': 39.35 MHz (FAIL at 100.00 MHz)
+
+Info: Max delay <async>                           -> posedge $glbnet$clk$TRELLIS_IO_IN: 5.04 ns
+Info: Max delay posedge $glbnet$clk$TRELLIS_IO_IN -> <async>                          : 5.80 ns
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 3 endpoint(s)
+Info:          + represents [1,3) endpoint(s)
+Info: [-15410, -14189) |****+
+Info: [-14189, -12968) | 
+Info: [-12968, -11747) | 
+Info: [-11747, -10526) | 
+Info: [-10526,  -9305) | 
+Info: [ -9305,  -8084) | 
+Info: [ -8084,  -6863) | 
+Info: [ -6863,  -5642) | 
+Info: [ -5642,  -4421) | 
+Info: [ -4421,  -3200) | 
+Info: [ -3200,  -1979) | 
+Info: [ -1979,   -758) | 
+Info: [  -758,    463) | 
+Info: [   463,   1684) | 
+Info: [  1684,   2905) | 
+Info: [  2905,   4126) | 
+Info: [  4126,   5347) | 
+Info: [  5347,   6568) | 
+Info: [  6568,   7789) |*+
+Info: [  7789,   9010) |************************************************************ 
+Info: Checksum: 0x4c38a0c2
+Info: Routing globals...
+Info:     routing clock net $glbnet$clk$TRELLIS_IO_IN using global 8
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 5517 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:       1000 |      392        607 |  392   607 |      5445|       0.49       0.49|
+Info:       2000 |      854       1145 |  462   538 |      5381|       0.79       1.28|
+Info:       3000 |     1394       1605 |  540   460 |      5283|       0.77       2.05|
+Info:       4000 |     1872       2127 |  478   522 |      5191|       0.82       2.87|
+Info:       5000 |     2367       2632 |  495   505 |      5119|       1.00       3.88|
+Info:       6000 |     2846       3153 |  479   521 |      5007|       0.89       4.76|
+Info:       7000 |     3376       3623 |  530   470 |      4850|       0.99       5.76|
+Info:       8000 |     3860       4139 |  484   516 |      4748|       1.09       6.84|
+Info:       9000 |     4363       4636 |  503   497 |      4593|       1.23       8.07|
+Info:      10000 |     4786       5213 |  423   577 |      4351|       1.27       9.34|
+Info:      11000 |     5244       5755 |  458   542 |      4193|       1.40      10.74|
+Info:      12000 |     5676       6323 |  432   568 |      4131|       1.60      12.34|
+Info:      13000 |     6163       6836 |  487   513 |      3885|       1.48      13.82|
+Info:      14000 |     6642       7357 |  479   521 |      3801|       1.06      14.88|
+Info:      15000 |     7165       7834 |  523   477 |      3595|       1.24      16.12|
+Info:      16000 |     7567       8432 |  402   598 |      3459|       0.81      16.93|
+Info:      17000 |     8081       8918 |  514   486 |      3268|       1.13      18.06|
+Info:      18000 |     8602       9397 |  521   479 |      3053|       1.47      19.53|
+Info:      19000 |     9139       9860 |  537   463 |      2849|       0.95      20.48|
+Info:      20000 |     9682      10317 |  543   457 |      2554|       1.31      21.79|
+Info:      21000 |    10222      10777 |  540   460 |      2289|       1.04      22.83|
+Info:      22000 |    10833      11166 |  611   389 |      2041|       0.86      23.70|
+Info:      23000 |    11412      11587 |  579   421 |      1839|       1.45      25.14|
+Info:      24000 |    11962      12037 |  550   450 |      1633|       1.12      26.26|
+Info:      25000 |    12469      12477 |  507   440 |      1325|       0.70      26.96|
+Info:      26000 |    12924      12854 |  455   377 |       825|       0.35      27.31|
+Info:      27000 |    13459      13236 |  535   382 |       457|       0.55      27.86|
+Info:      27947 |    13793      13808 |  334   572 |         0|       2.94      30.80|
+Info: Routing complete.
+Info: Router1 time 30.80s
+Info: Checksum: 0xeddcb7a4
+
+Info: Critical path report for clock '$glbnet$clk$TRELLIS_IO_IN' (posedge -> posedge):
+Info:       type curr  total name
+Info:   clk-to-q  0.52  0.52 Source n149_TRELLIS_FF_Q_205.Q
+Info:    routing  1.30  1.82 Net n149[206] (23,12) -> (23,13)
+Info:                          Sink n44_MULT18X18D_P9.A14
+Info:                          Defined in:
+Info:                               rtl/fir.vhd:42.5
+Info:      logic  3.93  5.75 Source n44_MULT18X18D_P9.P7
+Info:    routing  2.32  8.07 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_B0_PFUMX_Z_C0_LUT4_A_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_Z_1_A_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_1_D_LUT4_A_1_Z_PFUMX_Z_1_BLUT_LUT4_Z_C[1] (23,13) -> (9,11)
+Info:                          Sink dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_B0_PFUMX_Z_C0_LUT4_A_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_Z_1_A_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_1_D_LUT4_D_Z_PFUMX_ALUT_Z_LUT4_Z_1_D_LUT4_A_1_Z_PFUMX_Z_1_BLUT_LUT4_Z_D_LUT4_Z.B
+Info:                          Defined in:
+Info:                               rtl/fir.vhd:52.22
+Info:      logic  0.24  8.31 Source dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_B0_PFUMX_Z_C0_LUT4_A_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_Z_1_A_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_1_D_LUT4_D_Z_PFUMX_ALUT_Z_LUT4_Z_1_D_LUT4_A_1_Z_PFUMX_Z_1_BLUT_LUT4_Z_D_LUT4_Z.F
+Info:    routing  0.43  8.74 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_B0_PFUMX_Z_C0_LUT4_A_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_Z_1_A_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_1_D_LUT4_D_Z_PFUMX_ALUT_Z_LUT4_Z_1_D_LUT4_A_1_Z_PFUMX_Z_1_BLUT_LUT4_Z_D[4] (9,11) -> (9,11)
+Info:                          Sink dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_B0_PFUMX_Z_C0_LUT4_A_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_Z_1_A_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_1_D_LUT4_D_Z_PFUMX_ALUT_Z_LUT4_Z_1_D_LUT4_A_1_Z_PFUMX_Z_1_BLUT_LUT4_Z_D_LUT4_Z_1.D
+Info:                          Defined in:
+Info:                               C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/cells_map_trellis.v:108.23-108.24
+Info:      logic  0.24  8.98 Source dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_B0_PFUMX_Z_C0_LUT4_A_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_Z_1_A_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_1_D_LUT4_D_Z_PFUMX_ALUT_Z_LUT4_Z_1_D_LUT4_A_1_Z_PFUMX_Z_1_BLUT_LUT4_Z_D_LUT4_Z_1.F
+Info:    routing  0.80  9.78 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_B0_PFUMX_Z_C0_LUT4_A_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_Z_1_A_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_1_D_LUT4_D_Z_PFUMX_ALUT_Z_LUT4_Z_1_D_LUT4_A_1_Z_PFUMX_Z_1_BLUT_LUT4_Z_D[0] (9,11) -> (9,11)
+Info:                          Sink dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_B0_PFUMX_Z_C0_LUT4_A_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_Z_1_A_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_1_D_LUT4_D_Z_PFUMX_ALUT_Z_LUT4_Z_1_D_LUT4_D_Z_PFUMX_ALUT_Z_LUT4_Z_D_LUT4_A_Z_PFUMX_Z_C0_PFUMX_Z_ALUT_LUT4_Z.A
+Info:                          Defined in:
+Info:                               C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/cells_map_trellis.v:108.23-108.24
+Info:      logic  0.24  10.02 Source dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_B0_PFUMX_Z_C0_LUT4_A_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_Z_1_A_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_1_D_LUT4_D_Z_PFUMX_ALUT_Z_LUT4_Z_1_D_LUT4_D_Z_PFUMX_ALUT_Z_LUT4_Z_D_LUT4_A_Z_PFUMX_Z_C0_PFUMX_Z_ALUT_LUT4_Z.F
+Info:    routing  0.00  10.02 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_B0_PFUMX_Z_C0_LUT4_A_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_Z_1_A_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_1_D_LUT4_D_Z_PFUMX_ALUT_Z_LUT4_Z_1_D_LUT4_D_Z_PFUMX_ALUT_Z_LUT4_Z_D_LUT4_A_Z_PFUMX_Z_C0_PFUMX_Z_ALUT (9,11) -> (9,11)
+Info:                          Sink dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_B0_PFUMX_Z_C0_LUT4_A_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_Z_1_A_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_1_D_LUT4_D_Z_PFUMX_ALUT_Z_LUT4_Z_1_D_LUT4_D_Z_PFUMX_ALUT_Z_LUT4_Z_D_LUT4_A_Z_PFUMX_Z_C0_PFUMX_Z_BLUT_LUT4_Z.F1
+Info:                          Defined in:
+Info:                               C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/cells_map_trellis.v:133.22-133.24
+Info:      logic  0.17  10.18 Source dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_B0_PFUMX_Z_C0_LUT4_A_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_Z_1_A_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_1_D_LUT4_D_Z_PFUMX_ALUT_Z_LUT4_Z_1_D_LUT4_D_Z_PFUMX_ALUT_Z_LUT4_Z_D_LUT4_A_Z_PFUMX_Z_C0_PFUMX_Z_BLUT_LUT4_Z.OFX
+Info:    routing  0.96  11.14 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_B0_PFUMX_Z_C0_LUT4_A_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_Z_1_A_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_1_D_LUT4_D_Z_PFUMX_ALUT_Z_LUT4_Z_1_D_LUT4_D_Z_PFUMX_ALUT_Z_LUT4_Z_D_LUT4_A_Z_PFUMX_Z_C0[4] (9,11) -> (5,12)
+Info:                          Sink dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_B0_PFUMX_Z_C0_LUT4_A_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_Z_1_A_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_1_D_LUT4_D_Z_PFUMX_ALUT_Z_LUT4_Z_1_D_LUT4_D_Z_PFUMX_ALUT_Z_LUT4_Z_D_LUT4_A_Z_PFUMX_Z_1_BLUT_LUT4_Z.M
+Info:                          Defined in:
+Info:                               C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/cells_map_trellis.v:108.23-108.24
+Info:      logic  0.26  11.40 Source dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_B0_PFUMX_Z_C0_LUT4_A_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_Z_1_A_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_1_D_LUT4_D_Z_PFUMX_ALUT_Z_LUT4_Z_1_D_LUT4_D_Z_PFUMX_ALUT_Z_LUT4_Z_D_LUT4_A_Z_PFUMX_Z_1_BLUT_LUT4_Z.OFX
+Info:    routing  0.95  12.34 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_B0_PFUMX_Z_C0_LUT4_A_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_Z_1_A_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_A_Z_L6MUX21_Z_SD[1] (5,12) -> (4,10)
+Info:                          Sink dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_B0_PFUMX_Z_C0_LUT4_A_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_Z_1_A_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_1_D_LUT4_A_Z_L6MUX21_Z_1_SD_L6MUX21_Z_D1_PFUMX_Z_BLUT_LUT4_Z.C
+Info:                          Defined in:
+Info:                               C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/cells_map_trellis.v:108.23-108.24
+Info:      logic  0.40  12.74 Source dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_B0_PFUMX_Z_C0_LUT4_A_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_Z_1_A_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_1_D_LUT4_A_Z_L6MUX21_Z_1_SD_L6MUX21_Z_D1_PFUMX_Z_BLUT_LUT4_Z.OFX
+Info:    routing  0.00  12.74 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_B0_PFUMX_Z_C0_LUT4_A_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_Z_1_A_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_1_D_LUT4_A_Z_L6MUX21_Z_1_SD_L6MUX21_Z_D1 (4,10) -> (4,10)
+Info:                          Sink dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_B0_PFUMX_Z_C0_LUT4_A_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_Z_1_A_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_1_D_LUT4_A_Z_L6MUX21_Z_1_SD_L6MUX21_Z_D1_PFUMX_Z_ALUT_LUT4_Z.FXB
+Info:                          Defined in:
+Info:                               C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/cells_map_trellis.v:141.38-141.40
+Info:      logic  0.24  12.98 Source dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_B0_PFUMX_Z_C0_LUT4_A_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_Z_1_A_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_1_D_LUT4_A_Z_L6MUX21_Z_1_SD_L6MUX21_Z_D1_PFUMX_Z_ALUT_LUT4_Z.OFX
+Info:    routing  0.90  13.88 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_B0_PFUMX_Z_C0_LUT4_A_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_Z_1_A_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_1_D_LUT4_A_Z_L6MUX21_Z_1_SD[6] (4,10) -> (3,12)
+Info:                          Sink dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_B0_PFUMX_Z_C0_LUT4_A_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_Z_1_A_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_1_D_LUT4_D_Z_PFUMX_ALUT_Z_LUT4_Z_1_D_LUT4_A_Z_L6MUX21_Z_1_D1_L6MUX21_Z_D0_PFUMX_Z_ALUT_LUT4_Z.M
+Info:                          Defined in:
+Info:                               C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/cells_map_trellis.v:108.23-108.24
+Info:      logic  0.26  14.14 Source dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_B0_PFUMX_Z_C0_LUT4_A_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_Z_1_A_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_1_D_LUT4_D_Z_PFUMX_ALUT_Z_LUT4_Z_1_D_LUT4_A_Z_L6MUX21_Z_1_D1_L6MUX21_Z_D0_PFUMX_Z_ALUT_LUT4_Z.OFX
+Info:    routing  0.72  14.86 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_B0_PFUMX_Z_C0_LUT4_A_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_Z_1_A_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_PFUMX_Z_C0_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_D_LUT4_D_Z_PFUMX_BLUT_Z_LUT4_Z_1_D_LUT4_D_Z_PFUMX_ALUT_Z_LUT4_Z_1_D_LUT4_A_Z[3] (3,12) -> (3,15)
+Info:                          Sink dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_A0_PFUMX_Z_ALUT_LUT4_Z.D
+Info:                          Defined in:
+Info:                               C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/cells_map_trellis.v:108.23-108.24
+Info:      logic  0.24  15.09 Source dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_A0_PFUMX_Z_ALUT_LUT4_Z.F
+Info:    routing  0.00  15.09 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_A0_PFUMX_Z_ALUT (3,15) -> (3,15)
+Info:                          Sink dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_A0_PFUMX_Z_BLUT_LUT4_Z.F1
+Info:                          Defined in:
+Info:                               C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/cells_map_trellis.v:133.22-133.24
+Info:      logic  0.17  15.26 Source dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_A0_PFUMX_Z_BLUT_LUT4_Z.OFX
+Info:    routing  2.00  17.25 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_A0 (3,15) -> (12,21)
+Info:                          Sink dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT$CCU2_COMB0.A
+Info:      logic  0.45  17.70 Source dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT$CCU2_COMB0.FCO
+Info:    routing  0.00  17.70 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT$CCU2_FCI_INT (12,21) -> (12,21)
+Info:                          Sink dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT$CCU2_COMB1.FCI
+Info:      logic  0.00  17.70 Source dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT$CCU2_COMB1.FCO
+Info:    routing  0.00  17.70 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN (12,21) -> (13,21)
+Info:                          Sink dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  17.77 Source dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT$CCU2_COMB0.FCO
+Info:    routing  0.00  17.77 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT$CCU2_FCI_INT (13,21) -> (13,21)
+Info:                          Sink dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT$CCU2_COMB1.FCI
+Info:      logic  0.00  17.77 Source dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT$CCU2_COMB1.FCO
+Info:    routing  0.00  17.77 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN (13,21) -> (13,21)
+Info:                          Sink dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  17.84 Source dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT$CCU2_COMB0.FCO
+Info:    routing  0.00  17.84 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT$CCU2_FCI_INT (13,21) -> (13,21)
+Info:                          Sink dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT$CCU2_COMB1.FCI
+Info:      logic  0.40  18.25 Source dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT$CCU2_COMB1.F
+Info:    routing  1.32  19.57 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_S0_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT_S1[0] (13,21) -> (16,21)
+Info:                          Sink dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT$CCU2_COMB0.A
+Info:                          Defined in:
+Info:                               C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/cells_map_trellis.v:108.23-108.24
+Info:      logic  0.45  20.02 Source dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT$CCU2_COMB0.FCO
+Info:    routing  0.00  20.02 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT$CCU2_FCI_INT (16,21) -> (16,21)
+Info:                          Sink dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT$CCU2_COMB1.FCI
+Info:      logic  0.00  20.02 Source dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN_CCU2C_COUT$CCU2_COMB1.FCO
+Info:    routing  0.00  20.02 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_CIN_CCU2C_COUT_CIN_CCU2C_COUT_CIN (16,21) -> (16,21)
+Info:                          Sink dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_CIN_CCU2C_COUT_CIN_CCU2C_COUT$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               rtl/fir.vhd:57.18
+Info:                               C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  20.09 Source dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_CIN_CCU2C_COUT_CIN_CCU2C_COUT$CCU2_COMB0.FCO
+Info:    routing  0.00  20.09 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_CIN_CCU2C_COUT_CIN_CCU2C_COUT$CCU2_FCI_INT (16,21) -> (16,21)
+Info:                          Sink dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_CIN_CCU2C_COUT_CIN_CCU2C_COUT$CCU2_COMB1.FCI
+Info:      logic  0.00  20.09 Source dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_CIN_CCU2C_COUT_CIN_CCU2C_COUT$CCU2_COMB1.FCO
+Info:    routing  0.00  20.09 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_CIN_CCU2C_COUT_CIN (16,21) -> (17,21)
+Info:                          Sink dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_CIN_CCU2C_COUT$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               rtl/fir.vhd:57.18
+Info:                               C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  20.16 Source dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_CIN_CCU2C_COUT$CCU2_COMB0.FCO
+Info:    routing  0.00  20.16 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_CIN_CCU2C_COUT$CCU2_FCI_INT (17,21) -> (17,21)
+Info:                          Sink dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_CIN_CCU2C_COUT$CCU2_COMB1.FCI
+Info:      logic  0.00  20.16 Source dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_CIN_CCU2C_COUT$CCU2_COMB1.FCO
+Info:    routing  0.00  20.16 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_CIN (17,21) -> (17,21)
+Info:                          Sink dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               rtl/fir.vhd:57.18
+Info:                               C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  20.23 Source dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1$CCU2_COMB0.FCO
+Info:    routing  0.00  20.23 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1$CCU2_FCI_INT (17,21) -> (17,21)
+Info:                          Sink dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1$CCU2_COMB1.FCI
+Info:      logic  0.00  20.23 Source dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1$CCU2_COMB1.FCO
+Info:    routing  0.00  20.23 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_COUT (17,21) -> (17,21)
+Info:                          Sink dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_COUT_CCU2C_CIN$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               rtl/fir.vhd:57.18
+Info:                               C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  20.30 Source dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_COUT_CCU2C_CIN$CCU2_COMB0.FCO
+Info:    routing  0.00  20.30 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_COUT_CCU2C_CIN$CCU2_FCI_INT (17,21) -> (17,21)
+Info:                          Sink dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_COUT_CCU2C_CIN$CCU2_COMB1.FCI
+Info:      logic  0.00  20.30 Source dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_COUT_CCU2C_CIN$CCU2_COMB1.FCO
+Info:    routing  0.00  20.30 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_COUT_CCU2C_CIN_COUT (17,21) -> (17,21)
+Info:                          Sink dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_COUT_CCU2C_CIN_COUT_CCU2C_CIN$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               rtl/fir.vhd:57.18
+Info:                               C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  20.37 Source dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_COUT_CCU2C_CIN_COUT_CCU2C_CIN$CCU2_COMB0.FCO
+Info:    routing  0.00  20.37 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_COUT_CCU2C_CIN_COUT_CCU2C_CIN$CCU2_FCI_INT (17,21) -> (17,21)
+Info:                          Sink dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_COUT_CCU2C_CIN_COUT_CCU2C_CIN$CCU2_COMB1.FCI
+Info:      logic  0.00  20.37 Source dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_COUT_CCU2C_CIN_COUT_CCU2C_CIN$CCU2_COMB1.FCO
+Info:    routing  0.00  20.37 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT (17,21) -> (18,21)
+Info:                          Sink dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               rtl/fir.vhd:57.18
+Info:                               C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  20.44 Source dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN$CCU2_COMB0.FCO
+Info:    routing  0.00  20.44 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN$CCU2_FCI_INT (18,21) -> (18,21)
+Info:                          Sink dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN$CCU2_COMB1.FCI
+Info:      logic  0.00  20.44 Source dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN$CCU2_COMB1.FCO
+Info:    routing  0.00  20.44 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT (18,21) -> (18,21)
+Info:                          Sink dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               rtl/fir.vhd:57.18
+Info:                               C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  20.51 Source dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN$CCU2_COMB0.FCO
+Info:    routing  0.00  20.51 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN$CCU2_FCI_INT (18,21) -> (18,21)
+Info:                          Sink dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN$CCU2_COMB1.FCI
+Info:      logic  0.00  20.51 Source dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN$CCU2_COMB1.FCO
+Info:    routing  0.00  20.51 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT (18,21) -> (18,21)
+Info:                          Sink dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               rtl/fir.vhd:57.18
+Info:                               C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  20.58 Source dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN$CCU2_COMB0.FCO
+Info:    routing  0.00  20.58 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN$CCU2_FCI_INT (18,21) -> (18,21)
+Info:                          Sink dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN$CCU2_COMB1.FCI
+Info:      logic  0.00  20.58 Source dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN$CCU2_COMB1.FCO
+Info:    routing  0.00  20.58 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT (18,21) -> (18,21)
+Info:                          Sink dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               rtl/fir.vhd:57.18
+Info:                               C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.44  21.03 Source dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B_CCU2C_A1_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN_COUT_CCU2C_CIN$CCU2_COMB0.F
+Info:    routing  0.74  21.76 Net dout_TRELLIS_FF_Q_5_DI_LUT4_Z_B[2] (18,21) -> (19,22)
+Info:                          Sink dout_TRELLIS_FF_Q_15_LSR_LUT4_Z.C
+Info:                          Defined in:
+Info:                               C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/cells_map_trellis.v:108.23-108.24
+Info:      logic  0.24  22.00 Source dout_TRELLIS_FF_Q_15_LSR_LUT4_Z.F
+Info:    routing  0.32  22.32 Net dout_TRELLIS_FF_Q_15_LSR (19,22) -> (19,22)
+Info:                          Sink dout_TRELLIS_FF_Q_15.LSR
+Info:      setup  0.42  22.75 Source dout_TRELLIS_FF_Q_15.LSR
+Info: 9.99 ns logic, 12.76 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> 'posedge $glbnet$clk$TRELLIS_IO_IN':
+Info:       type curr  total name
+Info:     source  0.00  0.00 Source din[10]$tr_io.O
+Info:    routing  3.91  3.91 Net din[10]$TRELLIS_IO_IN (72,11) -> (22,12)
+Info:                          Sink n149_TRELLIS_FF_Q_233.M
+Info:                          Defined in:
+Info:                               rtl/fir.vhd:42.5
+Info:      setup  0.00  3.91 Source n149_TRELLIS_FF_Q_233.M
+Info: 0.00 ns logic, 3.91 ns routing
+
+Info: Critical path report for cross-domain path 'posedge $glbnet$clk$TRELLIS_IO_IN' -> '<async>':
+Info:       type curr  total name
+Info:   clk-to-q  0.52  0.52 Source dout_TRELLIS_FF_Q_12.Q
+Info:    routing  3.48  4.01 Net dout[2]$TRELLIS_IO_OUT (19,21) -> (72,20)
+Info:                          Sink dout[2]$tr_io.I
+Info:                          Defined in:
+Info:                               rtl/fir.vhd:42.5
+Info: 0.52 ns logic, 3.48 ns routing
+
+ERROR: Max frequency for clock '$glbnet$clk$TRELLIS_IO_IN': 43.96 MHz (FAIL at 100.00 MHz)
+
+Info: Max delay <async>                           -> posedge $glbnet$clk$TRELLIS_IO_IN: 3.91 ns
+Info: Max delay posedge $glbnet$clk$TRELLIS_IO_IN -> <async>                          : 4.01 ns
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 2 endpoint(s)
+Info:          + represents [1,2) endpoint(s)
+Info: [-12747, -11656) |*****+
+Info: [-11656, -10565) | 
+Info: [-10565,  -9474) | 
+Info: [ -9474,  -8383) | 
+Info: [ -8383,  -7292) | 
+Info: [ -7292,  -6201) | 
+Info: [ -6201,  -5110) | 
+Info: [ -5110,  -4019) | 
+Info: [ -4019,  -2928) | 
+Info: [ -2928,  -1837) | 
+Info: [ -1837,   -746) | 
+Info: [  -746,    345) | 
+Info: [   345,   1436) | 
+Info: [  1436,   2527) | 
+Info: [  2527,   3618) | 
+Info: [  3618,   4709) | 
+Info: [  4709,   5800) | 
+Info: [  5800,   6891) | 
+Info: [  6891,   7982) |*********************+
+Info: [  7982,   9073) |************************************************************ 
+0 warnings, 1 error
+
+Info: Program finished normally.

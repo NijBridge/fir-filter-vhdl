@@ -1,0 +1,1943 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+
+-- Running command `read_verilog build/fir.v; synth_ecp5 -top fir -json build/fir.json' --
+
+1. Executing Verilog-2005 frontend: build/fir.v
+Parsing Verilog input from `build/fir.v' to AST representation.
+Generating RTLIL representation for module `\fir'.
+Successfully finished Verilog frontend.
+
+2. Executing SYNTH_LATTICE pass.
+
+2.1. Executing Verilog-2005 frontend: C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/cells_sim_ecp5.v
+Parsing Verilog input from `C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/cells_sim_ecp5.v' to AST representation.
+Generating RTLIL representation for module `\LUT4'.
+Generating RTLIL representation for module `\$__ABC9_LUT5'.
+Generating RTLIL representation for module `\$__ABC9_LUT6'.
+Generating RTLIL representation for module `\$__ABC9_LUT7'.
+Generating RTLIL representation for module `\L6MUX21'.
+Generating RTLIL representation for module `\TRELLIS_RAM16X2'.
+Generating RTLIL representation for module `\PFUMX'.
+Generating RTLIL representation for module `\TRELLIS_DPR16X4'.
+Generating RTLIL representation for module `\DPR16X4C'.
+Generating RTLIL representation for module `\LUT2'.
+Generating RTLIL representation for module `\TRELLIS_FF'.
+Generating RTLIL representation for module `\TRELLIS_IO'.
+Generating RTLIL representation for module `\INV'.
+Generating RTLIL representation for module `\TRELLIS_COMB'.
+Generating RTLIL representation for module `\VLO'.
+Generating RTLIL representation for module `\VHI'.
+Generating RTLIL representation for module `\FD1P3AX'.
+Generating RTLIL representation for module `\FD1P3AY'.
+Generating RTLIL representation for module `\FD1P3BX'.
+Generating RTLIL representation for module `\FD1P3DX'.
+Generating RTLIL representation for module `\FD1P3IX'.
+Generating RTLIL representation for module `\FD1P3JX'.
+Generating RTLIL representation for module `\FD1S3AX'.
+Generating RTLIL representation for module `\FD1S3AY'.
+Generating RTLIL representation for module `\FD1S3BX'.
+Generating RTLIL representation for module `\FD1S3DX'.
+Generating RTLIL representation for module `\FD1S3IX'.
+Generating RTLIL representation for module `\FD1S3JX'.
+Generating RTLIL representation for module `\IFS1P3BX'.
+Generating RTLIL representation for module `\IFS1P3DX'.
+Generating RTLIL representation for module `\IFS1P3IX'.
+Generating RTLIL representation for module `\IFS1P3JX'.
+Generating RTLIL representation for module `\OFS1P3BX'.
+Generating RTLIL representation for module `\OFS1P3DX'.
+Generating RTLIL representation for module `\OFS1P3IX'.
+Generating RTLIL representation for module `\OFS1P3JX'.
+Generating RTLIL representation for module `\IB'.
+Generating RTLIL representation for module `\IBPU'.
+Generating RTLIL representation for module `\IBPD'.
+Generating RTLIL representation for module `\OB'.
+Generating RTLIL representation for module `\OBZ'.
+Generating RTLIL representation for module `\OBZPU'.
+Generating RTLIL representation for module `\OBZPD'.
+Generating RTLIL representation for module `\OBCO'.
+Generating RTLIL representation for module `\BB'.
+Generating RTLIL representation for module `\BBPU'.
+Generating RTLIL representation for module `\BBPD'.
+Generating RTLIL representation for module `\ILVDS'.
+Generating RTLIL representation for module `\OLVDS'.
+Generating RTLIL representation for module `\CCU2C'.
+Generating RTLIL representation for module `\DP16KD'.
+Successfully finished Verilog frontend.
+
+2.2. Executing Verilog-2005 frontend: C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/cells_bb_ecp5.v
+Parsing Verilog input from `C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/cells_bb_ecp5.v' to AST representation.
+Generating RTLIL representation for module `\GSR'.
+Generating RTLIL representation for module `\PUR'.
+Generating RTLIL representation for module `\SGSR'.
+Generating RTLIL representation for module `\PDPW16KD'.
+Generating RTLIL representation for module `\MULT18X18D'.
+Generating RTLIL representation for module `\ALU54B'.
+Generating RTLIL representation for module `\CLKDIVF'.
+Generating RTLIL representation for module `\PCSCLKDIV'.
+Generating RTLIL representation for module `\DCSC'.
+Generating RTLIL representation for module `\DCCA'.
+Generating RTLIL representation for module `\ECLKSYNCB'.
+Generating RTLIL representation for module `\ECLKBRIDGECS'.
+Generating RTLIL representation for module `\DELAYF'.
+Generating RTLIL representation for module `\DELAYG'.
+Generating RTLIL representation for module `\USRMCLK'.
+Generating RTLIL representation for module `\DQSBUFM'.
+Generating RTLIL representation for module `\DDRDLLA'.
+Generating RTLIL representation for module `\DLLDELD'.
+Generating RTLIL representation for module `\IDDRX1F'.
+Generating RTLIL representation for module `\IDDRX2F'.
+Generating RTLIL representation for module `\IDDR71B'.
+Generating RTLIL representation for module `\IDDRX2DQA'.
+Generating RTLIL representation for module `\ODDRX1F'.
+Generating RTLIL representation for module `\ODDRX2F'.
+Generating RTLIL representation for module `\ODDR71B'.
+Generating RTLIL representation for module `\OSHX2A'.
+Generating RTLIL representation for module `\TSHX2DQA'.
+Generating RTLIL representation for module `\TSHX2DQSA'.
+Generating RTLIL representation for module `\ODDRX2DQA'.
+Generating RTLIL representation for module `\ODDRX2DQSB'.
+Generating RTLIL representation for module `\EHXPLLL'.
+Generating RTLIL representation for module `\DTR'.
+Generating RTLIL representation for module `\OSCG'.
+Generating RTLIL representation for module `\EXTREFB'.
+Generating RTLIL representation for module `\JTAGG'.
+Generating RTLIL representation for module `\DCUA'.
+Successfully finished Verilog frontend.
+
+2.3. Executing HIERARCHY pass (managing design hierarchy).
+
+2.3.1. Analyzing design hierarchy..
+Top module:  \fir
+
+2.3.2. Analyzing design hierarchy..
+Top module:  \fir
+Removed 0 unused modules.
+
+2.4. Executing PROC pass (convert processes to netlists).
+
+2.4.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.4.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+2.4.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 6 assignments to connections.
+
+2.4.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\fir.$build/fir.v:328$proc$43'.
+  Set init value: \n155 = 256'0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+Found init rule in `\fir.$build/fir.v:323$proc$42'.
+  Set init value: \n154 = 16'0000000000000000
+Found init rule in `\fir.$build/fir.v:114$proc$41'.
+  Set init value: \taps = 256'0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+
+2.4.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.4.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+2.4.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\fir.$build/fir.v:328$proc$43'.
+Creating decoders for process `\fir.$build/fir.v:323$proc$42'.
+Creating decoders for process `\fir.$build/fir.v:114$proc$41'.
+Creating decoders for process `\fir.$build/fir.v:326$proc$40'.
+Creating decoders for process `\fir.$build/fir.v:321$proc$39'.
+Creating decoders for process `\fir.$build/fir.v:112$proc$1'.
+
+2.4.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\fir.\taps' from process `\fir.$build/fir.v:112$proc$1'.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [0]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [1]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [2]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [3]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [4]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [5]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [6]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [7]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [8]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [9]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [10]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [11]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [12]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [13]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [14]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [15]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [16]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [17]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [18]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [19]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [20]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [21]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [22]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [23]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [24]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [25]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [26]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [27]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [28]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [29]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [30]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [31]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [32]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [33]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [34]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [35]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [36]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [37]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [38]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [39]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [40]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [41]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [42]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [43]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [44]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [45]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [46]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [47]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [48]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [49]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [50]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [51]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [52]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [53]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [54]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [55]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [56]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [57]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [58]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [59]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [60]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [61]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [62]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [63]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [64]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [65]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [66]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [67]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [68]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [69]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [70]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [71]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [72]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [73]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [74]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [75]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [76]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [77]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [78]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [79]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [80]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [81]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [82]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [83]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [84]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [85]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [86]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [87]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [88]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [89]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [90]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [91]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [92]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [93]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [94]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [95]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [96]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [97]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [98]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [99]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [100]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [101]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [102]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [103]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [104]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [105]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [106]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [107]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [108]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [109]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [110]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [111]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [112]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [113]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [114]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [115]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [116]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [117]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [118]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [119]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [120]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [121]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [122]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [123]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [124]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [125]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [126]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [127]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [128]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [129]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [130]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [131]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [132]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [133]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [134]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [135]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [136]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [137]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [138]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [139]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [140]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [141]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [142]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [143]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [144]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [145]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [146]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [147]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [148]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [149]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [150]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [151]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [152]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [153]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [154]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [155]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [156]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [157]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [158]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [159]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [160]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [161]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [162]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [163]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [164]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [165]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [166]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [167]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [168]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [169]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [170]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [171]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [172]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [173]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [174]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [175]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [176]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [177]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [178]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [179]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [180]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [181]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [182]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [183]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [184]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [185]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [186]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [187]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [188]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [189]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [190]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [191]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [192]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [193]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [194]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [195]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [196]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [197]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [198]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [199]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [200]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [201]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [202]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [203]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [204]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [205]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [206]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [207]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [208]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [209]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [210]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [211]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [212]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [213]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [214]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [215]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [216]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [217]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [218]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [219]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [220]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [221]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [222]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [223]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [224]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [225]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [226]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [227]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [228]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [229]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [230]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [231]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [232]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [233]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [234]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [235]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [236]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [237]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [238]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [239]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [240]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [241]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [242]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [243]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [244]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [245]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [246]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [247]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [248]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [249]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [250]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [251]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [252]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [253]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [254]` in process `\fir.$build/fir.v:112$proc$1`.
+Removing init bit 1'0 for non-memory siginal `\fir.\taps [255]` in process `\fir.$build/fir.v:112$proc$1`.
+
+2.4.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\fir.\n155' using process `\fir.$build/fir.v:326$proc$40'.
+  created $dff cell `$procdff$269' with positive edge clock.
+Creating register for signal `\fir.\n154' using process `\fir.$build/fir.v:321$proc$39'.
+  created $dff cell `$procdff$270' with positive edge clock.
+
+2.4.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.4.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `fir.$build/fir.v:328$proc$43'.
+Removing empty process `fir.$build/fir.v:323$proc$42'.
+Removing empty process `fir.$build/fir.v:114$proc$41'.
+Removing empty process `fir.$build/fir.v:326$proc$40'.
+Removing empty process `fir.$build/fir.v:321$proc$39'.
+Removing empty process `fir.$build/fir.v:112$proc$1'.
+Cleaned up 0 empty switches.
+
+2.4.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fir.
+<suppressed ~1 debug messages>
+
+2.5. Executing CHECK pass (checking for obvious problems).
+Checking module fir...
+Found and reported 0 problems.
+
+2.6. Executing FLATTEN pass (flatten design).
+
+2.7. Executing TRIBUF pass.
+
+2.8. Executing DEMINOUT pass (demote inout ports to input or output).
+
+2.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fir.
+<suppressed ~9 debug messages>
+
+2.10. Executing CHECK pass (checking for obvious problems).
+Checking module fir...
+Found and reported 0 problems.
+
+2.11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fir..
+Removed 0 unused cells and 43 unused wires.
+<suppressed ~2 debug messages>
+
+2.12. Executing OPT pass (performing simple optimizations).
+
+2.12.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fir.
+
+2.12.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fir'.
+Computing hashes of 37 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+Removed a total of 0 cells.
+
+2.12.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fir..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~3 debug messages>
+
+2.12.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fir.
+Performed a total of 0 changes.
+
+2.12.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fir'.
+Computing hashes of 37 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+Removed a total of 0 cells.
+
+2.12.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.12.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fir..
+
+2.12.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fir.
+
+2.12.9. Finished fast OPT passes. (There is nothing left to do.)
+
+2.13. Executing FSM pass (extract and optimize FSM).
+
+2.13.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+2.13.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+2.13.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+2.13.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fir..
+
+2.13.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+2.13.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+2.13.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+2.13.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+2.14. Executing OPT pass (performing simple optimizations).
+
+2.14.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fir.
+
+2.14.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fir'.
+Computing hashes of 37 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+Removed a total of 0 cells.
+
+2.14.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fir..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~3 debug messages>
+
+2.14.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fir.
+Performed a total of 0 changes.
+
+2.14.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fir'.
+Computing hashes of 37 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+Removed a total of 0 cells.
+
+2.14.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $procdff$270 ($dff) from module fir (D = \n145, Q = \n154, rval = 16'0111111111111111).
+
+2.14.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fir..
+Removed 1 unused cells and 1 unused wires.
+<suppressed ~2 debug messages>
+
+2.14.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fir.
+
+2.14.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.14.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fir..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~2 debug messages>
+
+2.14.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fir.
+Performed a total of 0 changes.
+
+2.14.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fir'.
+Computing hashes of 36 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+Removed a total of 0 cells.
+
+2.14.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.14.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fir..
+
+2.14.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fir.
+
+2.14.16. Finished fast OPT passes. (There is nothing left to do.)
+
+2.15. Executing WREDUCE pass (reducing word size of cells).
+Removed top 25 bits (of 31) from port A of cell fir.$build/fir.v:151$mul$2 ($mul).
+Removed top 16 bits (of 32) from port B of cell fir.$build/fir.v:151$mul$2 ($mul).
+Removed top 9 bits (of 31) from port Y of cell fir.$build/fir.v:151$mul$2 ($mul).
+Converting cell fir.$build/fir.v:161$mul$4 ($mul) from unsigned to signed.
+Removed top 23 bits (of 32) from port A of cell fir.$build/fir.v:161$mul$4 ($mul).
+Removed top 16 bits (of 32) from port B of cell fir.$build/fir.v:161$mul$4 ($mul).
+Removed top 7 bits (of 32) from port Y of cell fir.$build/fir.v:161$mul$4 ($mul).
+Converting cell fir.$build/fir.v:165$add$5 ($add) from unsigned to signed.
+Removed top 13 bits (of 36) from port A of cell fir.$build/fir.v:165$add$5 ($add).
+Removed top 11 bits (of 36) from port B of cell fir.$build/fir.v:165$add$5 ($add).
+Removed top 10 bits (of 36) from port Y of cell fir.$build/fir.v:165$add$5 ($add).
+Removed top 22 bits (of 31) from port A of cell fir.$build/fir.v:171$mul$6 ($mul).
+Removed top 16 bits (of 32) from port B of cell fir.$build/fir.v:171$mul$6 ($mul).
+Removed top 6 bits (of 31) from port Y of cell fir.$build/fir.v:171$mul$6 ($mul).
+Converting cell fir.$build/fir.v:175$add$7 ($add) from unsigned to signed.
+Removed top 10 bits (of 36) from port A of cell fir.$build/fir.v:175$add$7 ($add).
+Removed top 10 bits (of 36) from port B of cell fir.$build/fir.v:175$add$7 ($add).
+Removed top 9 bits (of 36) from port Y of cell fir.$build/fir.v:175$add$7 ($add).
+Removed top 22 bits (of 27) from port A of cell fir.$build/fir.v:181$mul$8 ($mul).
+Removed top 16 bits (of 32) from port B of cell fir.$build/fir.v:181$mul$8 ($mul).
+Removed top 6 bits (of 27) from port Y of cell fir.$build/fir.v:181$mul$8 ($mul).
+Converting cell fir.$build/fir.v:185$add$9 ($add) from unsigned to signed.
+Removed top 9 bits (of 36) from port A of cell fir.$build/fir.v:185$add$9 ($add).
+Removed top 10 bits (of 36) from port B of cell fir.$build/fir.v:185$add$9 ($add).
+Removed top 8 bits (of 36) from port Y of cell fir.$build/fir.v:185$add$9 ($add).
+Converting cell fir.$build/fir.v:191$mul$10 ($mul) from unsigned to signed.
+Removed top 21 bits (of 32) from port A of cell fir.$build/fir.v:191$mul$10 ($mul).
+Removed top 16 bits (of 32) from port B of cell fir.$build/fir.v:191$mul$10 ($mul).
+Removed top 5 bits (of 32) from port Y of cell fir.$build/fir.v:191$mul$10 ($mul).
+Converting cell fir.$build/fir.v:195$add$11 ($add) from unsigned to signed.
+Removed top 8 bits (of 36) from port A of cell fir.$build/fir.v:195$add$11 ($add).
+Removed top 9 bits (of 36) from port B of cell fir.$build/fir.v:195$add$11 ($add).
+Removed top 7 bits (of 36) from port Y of cell fir.$build/fir.v:195$add$11 ($add).
+Converting cell fir.$build/fir.v:201$mul$12 ($mul) from unsigned to signed.
+Removed top 19 bits (of 32) from port A of cell fir.$build/fir.v:201$mul$12 ($mul).
+Removed top 16 bits (of 32) from port B of cell fir.$build/fir.v:201$mul$12 ($mul).
+Removed top 3 bits (of 32) from port Y of cell fir.$build/fir.v:201$mul$12 ($mul).
+Converting cell fir.$build/fir.v:205$add$13 ($add) from unsigned to signed.
+Removed top 7 bits (of 36) from port A of cell fir.$build/fir.v:205$add$13 ($add).
+Removed top 7 bits (of 36) from port B of cell fir.$build/fir.v:205$add$13 ($add).
+Removed top 6 bits (of 36) from port Y of cell fir.$build/fir.v:205$add$13 ($add).
+Removed top 18 bits (of 31) from port A of cell fir.$build/fir.v:211$mul$14 ($mul).
+Removed top 16 bits (of 32) from port B of cell fir.$build/fir.v:211$mul$14 ($mul).
+Removed top 2 bits (of 31) from port Y of cell fir.$build/fir.v:211$mul$14 ($mul).
+Converting cell fir.$build/fir.v:215$add$15 ($add) from unsigned to signed.
+Removed top 6 bits (of 36) from port A of cell fir.$build/fir.v:215$add$15 ($add).
+Removed top 6 bits (of 36) from port B of cell fir.$build/fir.v:215$add$15 ($add).
+Removed top 5 bits (of 36) from port Y of cell fir.$build/fir.v:215$add$15 ($add).
+Converting cell fir.$build/fir.v:221$mul$16 ($mul) from unsigned to signed.
+Removed top 18 bits (of 32) from port A of cell fir.$build/fir.v:221$mul$16 ($mul).
+Removed top 16 bits (of 32) from port B of cell fir.$build/fir.v:221$mul$16 ($mul).
+Removed top 2 bits (of 32) from port Y of cell fir.$build/fir.v:221$mul$16 ($mul).
+Converting cell fir.$build/fir.v:225$add$17 ($add) from unsigned to signed.
+Removed top 5 bits (of 36) from port A of cell fir.$build/fir.v:225$add$17 ($add).
+Removed top 6 bits (of 36) from port B of cell fir.$build/fir.v:225$add$17 ($add).
+Removed top 4 bits (of 36) from port Y of cell fir.$build/fir.v:225$add$17 ($add).
+Converting cell fir.$build/fir.v:231$mul$18 ($mul) from unsigned to signed.
+Removed top 18 bits (of 32) from port A of cell fir.$build/fir.v:231$mul$18 ($mul).
+Removed top 16 bits (of 32) from port B of cell fir.$build/fir.v:231$mul$18 ($mul).
+Removed top 2 bits (of 32) from port Y of cell fir.$build/fir.v:231$mul$18 ($mul).
+Converting cell fir.$build/fir.v:235$add$19 ($add) from unsigned to signed.
+Removed top 4 bits (of 36) from port A of cell fir.$build/fir.v:235$add$19 ($add).
+Removed top 6 bits (of 36) from port B of cell fir.$build/fir.v:235$add$19 ($add).
+Removed top 3 bits (of 36) from port Y of cell fir.$build/fir.v:235$add$19 ($add).
+Removed top 18 bits (of 31) from port A of cell fir.$build/fir.v:241$mul$20 ($mul).
+Removed top 16 bits (of 32) from port B of cell fir.$build/fir.v:241$mul$20 ($mul).
+Removed top 2 bits (of 31) from port Y of cell fir.$build/fir.v:241$mul$20 ($mul).
+Converting cell fir.$build/fir.v:245$add$21 ($add) from unsigned to signed.
+Removed top 3 bits (of 36) from port A of cell fir.$build/fir.v:245$add$21 ($add).
+Removed top 6 bits (of 36) from port B of cell fir.$build/fir.v:245$add$21 ($add).
+Removed top 2 bits (of 36) from port Y of cell fir.$build/fir.v:245$add$21 ($add).
+Converting cell fir.$build/fir.v:251$mul$22 ($mul) from unsigned to signed.
+Removed top 19 bits (of 32) from port A of cell fir.$build/fir.v:251$mul$22 ($mul).
+Removed top 16 bits (of 32) from port B of cell fir.$build/fir.v:251$mul$22 ($mul).
+Removed top 3 bits (of 32) from port Y of cell fir.$build/fir.v:251$mul$22 ($mul).
+Converting cell fir.$build/fir.v:255$add$23 ($add) from unsigned to signed.
+Removed top 2 bits (of 36) from port A of cell fir.$build/fir.v:255$add$23 ($add).
+Removed top 7 bits (of 36) from port B of cell fir.$build/fir.v:255$add$23 ($add).
+Removed top 1 bits (of 36) from port Y of cell fir.$build/fir.v:255$add$23 ($add).
+Converting cell fir.$build/fir.v:261$mul$24 ($mul) from unsigned to signed.
+Removed top 21 bits (of 32) from port A of cell fir.$build/fir.v:261$mul$24 ($mul).
+Removed top 16 bits (of 32) from port B of cell fir.$build/fir.v:261$mul$24 ($mul).
+Removed top 5 bits (of 32) from port Y of cell fir.$build/fir.v:261$mul$24 ($mul).
+Converting cell fir.$build/fir.v:265$add$25 ($add) from unsigned to signed.
+Removed top 1 bits (of 36) from port A of cell fir.$build/fir.v:265$add$25 ($add).
+Removed top 9 bits (of 36) from port B of cell fir.$build/fir.v:265$add$25 ($add).
+Removed top 22 bits (of 27) from port A of cell fir.$build/fir.v:271$mul$26 ($mul).
+Removed top 16 bits (of 32) from port B of cell fir.$build/fir.v:271$mul$26 ($mul).
+Removed top 6 bits (of 27) from port Y of cell fir.$build/fir.v:271$mul$26 ($mul).
+Removed top 22 bits (of 31) from port A of cell fir.$build/fir.v:281$mul$28 ($mul).
+Removed top 16 bits (of 32) from port B of cell fir.$build/fir.v:281$mul$28 ($mul).
+Removed top 6 bits (of 31) from port Y of cell fir.$build/fir.v:281$mul$28 ($mul).
+Converting cell fir.$build/fir.v:291$mul$30 ($mul) from unsigned to signed.
+Removed top 23 bits (of 32) from port A of cell fir.$build/fir.v:291$mul$30 ($mul).
+Removed top 16 bits (of 32) from port B of cell fir.$build/fir.v:291$mul$30 ($mul).
+Removed top 7 bits (of 32) from port Y of cell fir.$build/fir.v:291$mul$30 ($mul).
+Removed top 25 bits (of 31) from port A of cell fir.$build/fir.v:301$mul$32 ($mul).
+Removed top 16 bits (of 32) from port B of cell fir.$build/fir.v:301$mul$32 ($mul).
+Removed top 9 bits (of 31) from port Y of cell fir.$build/fir.v:301$mul$32 ($mul).
+Removed top 15 bits (of 36) from port A of cell fir.$build/fir.v:309$gt$35 ($gt).
+Removed top 20 bits (of 36) from port B of cell fir.$build/fir.v:309$gt$35 ($gt).
+Removed top 15 bits (of 36) from port A of cell fir.$build/fir.v:311$lt$36 ($lt).
+Removed top 20 bits (of 36) from port B of cell fir.$build/fir.v:311$lt$36 ($lt).
+
+2.16. Executing PEEPOPT pass (run peephole optimizers).
+
+2.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fir..
+
+2.18. Executing SHARE pass (SAT-based resource sharing).
+
+2.19. Executing TECHMAP pass (map to technology primitives).
+
+2.19.1. Executing Verilog-2005 frontend: C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/cmp2lut.v
+Parsing Verilog input from `C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/cmp2lut.v' to AST representation.
+Generating RTLIL representation for module `\_90_lut_cmp_'.
+Successfully finished Verilog frontend.
+
+2.19.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~59 debug messages>
+
+2.20. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fir.
+
+2.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fir..
+
+2.22. Executing TECHMAP pass (map to technology primitives).
+
+2.22.1. Executing Verilog-2005 frontend: C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/mul2dsp.v
+Parsing Verilog input from `C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/mul2dsp.v' to AST representation.
+Generating RTLIL representation for module `\_80_mul'.
+Generating RTLIL representation for module `\_90_soft_mul'.
+Successfully finished Verilog frontend.
+
+2.22.2. Continuing TECHMAP pass.
+Using template $paramod$e77c734a3131633a6c8461711bacea5842d2e296\_80_mul for cells of type $mul.
+Using template $paramod$51f1c2ec062795c773de4bc65558af1670924d97\_80_mul for cells of type $mul.
+Using template $paramod$f56d814b8fc6673d5fe05489aa76a5a9e3c166fd\_80_mul for cells of type $mul.
+Using template $paramod$80697e8ff0fd2314fc67d879d56f4b23b33f30d9\_80_mul for cells of type $mul.
+Using template $paramod$b865656ec221fe3a80d3c93d37e17c251eec9a39\_80_mul for cells of type $mul.
+Using template $paramod$1d68b4e35235c3ad96d5bd1d06866017f295457c\_80_mul for cells of type $mul.
+Using template $paramod$861c145ae5fdbb73c2f31ff97502329e964d0e3e\_80_mul for cells of type $mul.
+Using template $paramod$7453acbb880338b2c856ba0830fd86ce38f18506\_80_mul for cells of type $mul.
+Using template $paramod$e09aaefd7f4d6f260e1056add4a8a385809d01b0\_80_mul for cells of type $mul.
+Using template $paramod$97c4d3fdd901db81c401178f4dbe21da3b698d8f\_80_mul for cells of type $mul.
+Using template $paramod$4cb8f19137f75e0a185b017251a03f2869fbd89a\_80_mul for cells of type $mul.
+Using template $paramod$9d1f9455d4c429def1ee391ced1474f0531371d2\_80_mul for cells of type $mul.
+No more expansions possible.
+<suppressed ~540 debug messages>
+
+2.23. Executing TECHMAP pass (map to technology primitives).
+
+2.23.1. Executing Verilog-2005 frontend: C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/dsp_map_18x18.v
+Parsing Verilog input from `C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/dsp_map_18x18.v' to AST representation.
+Generating RTLIL representation for module `$__MUL18X18'.
+Successfully finished Verilog frontend.
+
+2.23.2. Continuing TECHMAP pass.
+Using template $paramod$f44e91ba6d686da69aae4105d46a19522af031e9$__MUL18X18 for cells of type $__MUL18X18.
+Using template $paramod$1cc86842b3638010a4a155e39b537b73fb84f694$__MUL18X18 for cells of type $__MUL18X18.
+Using template $paramod$ff3c30580dd20790a013fa80125f932766c32941$__MUL18X18 for cells of type $__MUL18X18.
+Using template $paramod$4a017ea14fa38114371f8fff8967be220bf79172$__MUL18X18 for cells of type $__MUL18X18.
+Using template $paramod$177d0d41085841719496fee0b44c292e2629e299$__MUL18X18 for cells of type $__MUL18X18.
+Using template $paramod$b4d18d436aba48d780c633f204517fc0e8e0b6c3$__MUL18X18 for cells of type $__MUL18X18.
+No more expansions possible.
+<suppressed ~121 debug messages>
+
+2.24. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module fir:
+  creating $macc model for $build/fir.v:305$add$33 ($add).
+  creating $macc model for $build/fir.v:295$add$31 ($add).
+  creating $macc model for $build/fir.v:285$add$29 ($add).
+  creating $macc model for $build/fir.v:275$add$27 ($add).
+  creating $macc model for $build/fir.v:265$add$25 ($add).
+  creating $macc model for $build/fir.v:255$add$23 ($add).
+  creating $macc model for $build/fir.v:245$add$21 ($add).
+  creating $macc model for $build/fir.v:235$add$19 ($add).
+  creating $macc model for $build/fir.v:225$add$17 ($add).
+  creating $macc model for $build/fir.v:215$add$15 ($add).
+  creating $macc model for $build/fir.v:205$add$13 ($add).
+  creating $macc model for $build/fir.v:195$add$11 ($add).
+  creating $macc model for $build/fir.v:185$add$9 ($add).
+  creating $macc model for $build/fir.v:175$add$7 ($add).
+  creating $macc model for $build/fir.v:165$add$5 ($add).
+  merging $macc model for $build/fir.v:165$add$5 into $build/fir.v:175$add$7.
+  merging $macc model for $build/fir.v:175$add$7 into $build/fir.v:185$add$9.
+  merging $macc model for $build/fir.v:185$add$9 into $build/fir.v:195$add$11.
+  merging $macc model for $build/fir.v:195$add$11 into $build/fir.v:205$add$13.
+  merging $macc model for $build/fir.v:205$add$13 into $build/fir.v:215$add$15.
+  merging $macc model for $build/fir.v:215$add$15 into $build/fir.v:225$add$17.
+  merging $macc model for $build/fir.v:225$add$17 into $build/fir.v:235$add$19.
+  merging $macc model for $build/fir.v:235$add$19 into $build/fir.v:245$add$21.
+  merging $macc model for $build/fir.v:245$add$21 into $build/fir.v:255$add$23.
+  merging $macc model for $build/fir.v:255$add$23 into $build/fir.v:265$add$25.
+  merging $macc model for $build/fir.v:265$add$25 into $build/fir.v:275$add$27.
+  merging $macc model for $build/fir.v:275$add$27 into $build/fir.v:285$add$29.
+  merging $macc model for $build/fir.v:285$add$29 into $build/fir.v:295$add$31.
+  merging $macc model for $build/fir.v:295$add$31 into $build/fir.v:305$add$33.
+  creating $macc cell for $build/fir.v:305$add$33: $auto$alumacc.cc:427:replace_macc$320
+  creating $alu model for $build/fir.v:311$lt$36 ($lt): new $alu
+  creating $alu model for $build/fir.v:309$gt$35 ($gt): new $alu
+  creating $alu cell for $build/fir.v:309$gt$35: $auto$alumacc.cc:578:replace_alu$323
+  creating $alu cell for $build/fir.v:311$lt$36: $auto$alumacc.cc:578:replace_alu$336
+  created 2 $alu and 1 $macc cells.
+
+2.25. Executing OPT pass (performing simple optimizations).
+
+2.25.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fir.
+<suppressed ~1 debug messages>
+
+2.25.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fir'.
+Computing hashes of 43 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+Removed a total of 0 cells.
+
+2.25.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fir..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~2 debug messages>
+
+2.25.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fir.
+Performed a total of 0 changes.
+
+2.25.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fir'.
+Computing hashes of 43 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+Removed a total of 0 cells.
+
+2.25.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.25.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fir..
+Removed 15 unused cells and 183 unused wires.
+<suppressed ~21 debug messages>
+
+2.25.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fir.
+
+2.25.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.25.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fir..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~2 debug messages>
+
+2.25.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fir.
+Performed a total of 0 changes.
+
+2.25.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fir'.
+Computing hashes of 28 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+Removed a total of 0 cells.
+
+2.25.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.25.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fir..
+
+2.25.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fir.
+
+2.25.16. Finished fast OPT passes. (There is nothing left to do.)
+
+2.26. Executing MEMORY pass.
+
+2.26.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+2.26.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+2.26.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+2.26.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+2.26.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+2.26.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fir..
+
+2.26.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+2.26.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+2.26.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fir..
+
+2.26.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+2.27. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fir..
+
+2.28. Executing MEMORY_LIBMAP pass (mapping memories to cells).
+
+2.29. Executing TECHMAP pass (map to technology primitives).
+
+2.29.1. Executing Verilog-2005 frontend: C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/lutrams_map_trellis.v
+Parsing Verilog input from `C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/lutrams_map_trellis.v' to AST representation.
+Generating RTLIL representation for module `$__TRELLIS_DPR16X4_'.
+Successfully finished Verilog frontend.
+
+2.29.2. Executing Verilog-2005 frontend: C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/brams_map_16kd.v
+Parsing Verilog input from `C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/brams_map_16kd.v' to AST representation.
+Generating RTLIL representation for module `$__DP16KD_'.
+Generating RTLIL representation for module `$__PDPW16KD_'.
+Successfully finished Verilog frontend.
+
+2.29.3. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~5 debug messages>
+
+2.30. Executing OPT pass (performing simple optimizations).
+
+2.30.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fir.
+<suppressed ~185 debug messages>
+
+2.30.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fir'.
+Computing hashes of 43 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+Removed a total of 0 cells.
+
+2.30.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.30.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fir..
+Removed 15 unused cells and 15 unused wires.
+<suppressed ~16 debug messages>
+
+2.30.5. Finished fast OPT passes.
+
+2.31. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+2.32. Executing OPT pass (performing simple optimizations).
+
+2.32.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fir.
+
+2.32.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fir'.
+Computing hashes of 28 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+Removed a total of 0 cells.
+
+2.32.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fir..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~2 debug messages>
+
+2.32.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fir.
+Performed a total of 0 changes.
+
+2.32.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fir'.
+Computing hashes of 28 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+Removed a total of 0 cells.
+
+2.32.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.32.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fir..
+
+2.32.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fir.
+
+2.32.9. Finished fast OPT passes. (There is nothing left to do.)
+
+2.33. Executing TECHMAP pass (map to technology primitives).
+
+2.33.1. Executing Verilog-2005 frontend: C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/techmap.v
+Parsing Verilog input from `C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+2.33.2. Executing Verilog-2005 frontend: C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/arith_map_ccu2c.v
+Parsing Verilog input from `C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/arith_map_ccu2c.v' to AST representation.
+Generating RTLIL representation for module `\_80_ccu2c_alu'.
+Successfully finished Verilog frontend.
+
+2.33.3. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $dff.
+Using extmapper simplemap for cells of type $sdff.
+Using extmapper maccmap for cells of type $macc_v2.
+  add { \n30 [22:1] 1'0 } (23 bits, signed)
+  add \n36 [24:0] (25 bits, signed)
+  add { \n44 [25:1] 1'0 } (26 bits, signed)
+  add { \n51 [25:5] 5'00000 } (26 bits, signed)
+  add \n57 [26:0] (27 bits, signed)
+  add \n64 [28:0] (29 bits, signed)
+  add { \n72 [29:1] 1'0 } (30 bits, signed)
+  add \n78 [29:0] (30 bits, signed)
+  add \n85 [29:0] (30 bits, signed)
+  add { \n93 [29:1] 1'0 } (30 bits, signed)
+  add \n99 [28:0] (29 bits, signed)
+  add \n106 [26:0] (27 bits, signed)
+  add { \n114 [25] \n114 [25] \n114 [25] \n114 [25] \n114 [25] \n114 [25] \n114 [25] \n114 [25] \n114 [25] \n114 [25] \n114 [25:5] 5'00000 } (36 bits, unsigned)
+  add { \n121 [25] \n121 [25] \n121 [25] \n121 [25] \n121 [25] \n121 [25] \n121 [25] \n121 [25] \n121 [25] \n121 [25] \n121 [25:1] 1'0 } (36 bits, unsigned)
+  add { \n127 [24] \n127 [24] \n127 [24] \n127 [24] \n127 [24] \n127 [24] \n127 [24] \n127 [24] \n127 [24] \n127 [24] \n127 [24] \n127 [24:0] } (36 bits, unsigned)
+  add { \n135 [22] \n135 [22] \n135 [22] \n135 [22] \n135 [22] \n135 [22] \n135 [22] \n135 [22] \n135 [22] \n135 [22] \n135 [22] \n135 [22] \n135 [22] \n135 [22:1] 1'0 } (36 bits, unsigned)
+Using template $paramod$328162ee198e2759a51d4cc2eb7485657b35476c\_80_ccu2c_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $xor.
+Using extmapper simplemap for cells of type $reduce_and.
+Using extmapper simplemap for cells of type $or.
+Using template $paramod$797f304753ada25e81e0136e8550054714e53b0b\_80_ccu2c_alu for cells of type $alu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000100100 for cells of type $fa.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000100011 for cells of type $fa.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000100010 for cells of type $fa.
+Using template $paramod$9fb24bf0faa43f804d3c379242188667e42c235c\_80_ccu2c_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $logic_or.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $pos.
+Using extmapper simplemap for cells of type $and.
+No more expansions possible.
+<suppressed ~397 debug messages>
+
+2.34. Executing OPT pass (performing simple optimizations).
+
+2.34.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fir.
+<suppressed ~257 debug messages>
+
+2.34.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fir'.
+Computing hashes of 2920 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+Computing hashes of 2836 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+Computing hashes of 2758 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+Computing hashes of 2719 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+Computing hashes of 2679 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+Computing hashes of 2645 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+Computing hashes of 2628 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+Computing hashes of 2608 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+Computing hashes of 2590 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+Computing hashes of 2581 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+Computing hashes of 2567 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+Computing hashes of 2553 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+Computing hashes of 2546 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+Computing hashes of 2540 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+Computing hashes of 2534 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+Computing hashes of 2531 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+Computing hashes of 2527 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+Computing hashes of 2523 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+Computing hashes of 2521 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+Computing hashes of 2519 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+<suppressed ~1203 debug messages>
+Removed a total of 401 cells.
+
+2.34.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.34.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fir..
+Removed 137 unused cells and 333 unused wires.
+<suppressed ~138 debug messages>
+
+2.34.5. Finished fast OPT passes.
+
+2.35. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fir..
+
+2.36. Executing DFFLEGALIZE pass (convert FFs and LATCHes to types supported by the target).
+
+2.37. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fir'.
+Computing hashes of 2398 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+Removed a total of 0 cells.
+
+2.38. Executing TECHMAP pass (map to technology primitives).
+
+2.38.1. Executing Verilog-2005 frontend: C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/cells_map_trellis.v
+Parsing Verilog input from `C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/cells_map_trellis.v' to AST representation.
+Generating RTLIL representation for module `$_DFF_N_'.
+Generating RTLIL representation for module `$_DFF_P_'.
+Generating RTLIL representation for module `$_DFFE_NN_'.
+Generating RTLIL representation for module `$_DFFE_PN_'.
+Generating RTLIL representation for module `$_DFFE_NP_'.
+Generating RTLIL representation for module `$_DFFE_PP_'.
+Generating RTLIL representation for module `$_DFF_NP0_'.
+Generating RTLIL representation for module `$_DFF_NP1_'.
+Generating RTLIL representation for module `$_DFF_PP0_'.
+Generating RTLIL representation for module `$_DFF_PP1_'.
+Generating RTLIL representation for module `$_SDFF_NP0_'.
+Generating RTLIL representation for module `$_SDFF_NP1_'.
+Generating RTLIL representation for module `$_SDFF_PP0_'.
+Generating RTLIL representation for module `$_SDFF_PP1_'.
+Generating RTLIL representation for module `$_DFFE_NP0P_'.
+Generating RTLIL representation for module `$_DFFE_NP1P_'.
+Generating RTLIL representation for module `$_DFFE_PP0P_'.
+Generating RTLIL representation for module `$_DFFE_PP1P_'.
+Generating RTLIL representation for module `$_DFFE_NP0N_'.
+Generating RTLIL representation for module `$_DFFE_NP1N_'.
+Generating RTLIL representation for module `$_DFFE_PP0N_'.
+Generating RTLIL representation for module `$_DFFE_PP1N_'.
+Generating RTLIL representation for module `$_SDFFE_NP0P_'.
+Generating RTLIL representation for module `$_SDFFE_NP1P_'.
+Generating RTLIL representation for module `$_SDFFE_PP0P_'.
+Generating RTLIL representation for module `$_SDFFE_PP1P_'.
+Generating RTLIL representation for module `$_SDFFE_NP0N_'.
+Generating RTLIL representation for module `$_SDFFE_NP1N_'.
+Generating RTLIL representation for module `$_SDFFE_PP0N_'.
+Generating RTLIL representation for module `$_SDFFE_PP1N_'.
+Generating RTLIL representation for module `$_ALDFF_NP_'.
+Generating RTLIL representation for module `$_ALDFF_PP_'.
+Generating RTLIL representation for module `$_ALDFFE_NPN_'.
+Generating RTLIL representation for module `$_ALDFFE_NPP_'.
+Generating RTLIL representation for module `$_ALDFFE_PPN_'.
+Generating RTLIL representation for module `$_ALDFFE_PPP_'.
+Generating RTLIL representation for module `\FD1P3AX'.
+Generating RTLIL representation for module `\FD1P3AY'.
+Generating RTLIL representation for module `\FD1P3BX'.
+Generating RTLIL representation for module `\FD1P3DX'.
+Generating RTLIL representation for module `\FD1P3IX'.
+Generating RTLIL representation for module `\FD1P3JX'.
+Generating RTLIL representation for module `\FD1S3AX'.
+Generating RTLIL representation for module `\FD1S3AY'.
+Generating RTLIL representation for module `\FD1S3BX'.
+Generating RTLIL representation for module `\FD1S3DX'.
+Generating RTLIL representation for module `\FD1S3IX'.
+Generating RTLIL representation for module `\FD1S3JX'.
+Generating RTLIL representation for module `\IFS1P3BX'.
+Generating RTLIL representation for module `\IFS1P3DX'.
+Generating RTLIL representation for module `\IFS1P3IX'.
+Generating RTLIL representation for module `\IFS1P3JX'.
+Generating RTLIL representation for module `\OFS1P3BX'.
+Generating RTLIL representation for module `\OFS1P3DX'.
+Generating RTLIL representation for module `\OFS1P3IX'.
+Generating RTLIL representation for module `\OFS1P3JX'.
+Generating RTLIL representation for module `\IB'.
+Generating RTLIL representation for module `\IBPU'.
+Generating RTLIL representation for module `\IBPD'.
+Generating RTLIL representation for module `\OB'.
+Generating RTLIL representation for module `\OBZ'.
+Generating RTLIL representation for module `\OBZPU'.
+Generating RTLIL representation for module `\OBZPD'.
+Generating RTLIL representation for module `\OBCO'.
+Generating RTLIL representation for module `\BB'.
+Generating RTLIL representation for module `\BBPU'.
+Generating RTLIL representation for module `\BBPD'.
+Generating RTLIL representation for module `\ILVDS'.
+Generating RTLIL representation for module `\OLVDS'.
+Successfully finished Verilog frontend.
+
+2.38.2. Continuing TECHMAP pass.
+Using template $paramod$_DFF_P_\_TECHMAP_WIREINIT_Q_=1'0 for cells of type $_DFF_P_.
+Using template $_SDFF_PP0_ for cells of type $_SDFF_PP0_.
+No more expansions possible.
+<suppressed ~352 debug messages>
+
+2.39. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fir.
+
+2.40. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+
+2.41. Executing LATTICE_GSR pass (implement FF init values).
+Handling GSR in fir.
+
+2.42. Executing ATTRMVCP pass (move or copy attributes).
+
+2.43. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fir..
+Removed 0 unused cells and 1089 unused wires.
+<suppressed ~1 debug messages>
+
+2.44. Executing CHECK pass (checking for obvious problems).
+Checking module fir...
+Found and reported 0 problems.
+
+2.45. Executing TECHMAP pass (map to technology primitives).
+
+2.45.1. Executing Verilog-2005 frontend: C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/latches_map.v
+Parsing Verilog input from `C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/latches_map.v' to AST representation.
+Generating RTLIL representation for module `$_DLATCH_N_'.
+Generating RTLIL representation for module `$_DLATCH_P_'.
+Successfully finished Verilog frontend.
+
+2.45.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~4 debug messages>
+
+2.46. Executing ABC9 pass.
+
+2.46.1. Executing ABC9_OPS pass (helper functions for ABC9).
+
+2.46.2. Executing ABC9_OPS pass (helper functions for ABC9).
+
+2.46.3. Executing SCC pass (detecting logic loops).
+Found 0 SCCs in module fir.
+Found 0 SCCs.
+
+2.46.4. Executing ABC9_OPS pass (helper functions for ABC9).
+
+2.46.5. Executing TECHMAP pass (map to technology primitives).
+
+2.46.5.1. Executing Verilog-2005 frontend: C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/techmap.v
+Parsing Verilog input from `C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+2.46.5.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~166 debug messages>
+
+2.46.6. Executing OPT pass (performing simple optimizations).
+
+2.46.6.1. Executing OPT_EXPR pass (perform const folding).
+
+2.46.6.2. Executing OPT_MERGE pass (detect identical cells).
+Removed a total of 0 cells.
+
+2.46.6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Removed 0 multiplexer ports.
+
+2.46.6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+Performed a total of 0 changes.
+
+2.46.6.5. Executing OPT_MERGE pass (detect identical cells).
+Removed a total of 0 cells.
+
+2.46.6.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.46.6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+
+2.46.6.8. Executing OPT_EXPR pass (perform const folding).
+
+2.46.6.9. Finished fast OPT passes. (There is nothing left to do.)
+
+2.46.7. Executing TECHMAP pass (map to technology primitives).
+
+2.46.7.1. Executing Verilog-2005 frontend: C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/abc9_map.v
+Parsing Verilog input from `C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/abc9_map.v' to AST representation.
+Lexer warning: The SystemVerilog keyword `bit' (at C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/abc9_map.v:35) is not recognized unless read_verilog is called with -sv!
+Generating RTLIL representation for module `$__ABC9_BARRIER_MAP'.
+Successfully finished Verilog frontend.
+
+2.46.7.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~3 debug messages>
+
+2.46.8. Executing Verilog-2005 frontend: C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/abc9_model.v
+Parsing Verilog input from `C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/abc9_model.v' to AST representation.
+Generating RTLIL representation for module `$__ABC9_DELAY'.
+Generating RTLIL representation for module `$__ABC9_BARRIER'.
+Generating RTLIL representation for module `$__ABC9_SCC_BREAKER'.
+Generating RTLIL representation for module `$__DFF_N__$abc9_flop'.
+Generating RTLIL representation for module `$__DFF_P__$abc9_flop'.
+Successfully finished Verilog frontend.
+
+2.46.9. Executing ABC9_OPS pass (helper functions for ABC9).
+<suppressed ~2 debug messages>
+
+2.46.10. Executing ABC9_OPS pass (helper functions for ABC9).
+
+2.46.11. Executing ABC9_OPS pass (helper functions for ABC9).
+<suppressed ~2 debug messages>
+
+2.46.12. Executing TECHMAP pass (map to technology primitives).
+
+2.46.12.1. Executing Verilog-2005 frontend: C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/techmap.v
+Parsing Verilog input from `C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+2.46.12.2. Continuing TECHMAP pass.
+Using template $paramod$838872d5a4bab89607f53482b205c0fd50d8b82e\CCU2C for cells of type $paramod$838872d5a4bab89607f53482b205c0fd50d8b82e\CCU2C.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod\LUT2\INIT=4'1010 for cells of type LUT2.
+Using template $paramod\LUT4\INIT=16'1001011010101010 for cells of type LUT4.
+Using extmapper simplemap for cells of type $mux.
+No more expansions possible.
+<suppressed ~204 debug messages>
+
+2.46.13. Executing OPT pass (performing simple optimizations).
+
+2.46.13.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fir.
+<suppressed ~18 debug messages>
+
+2.46.13.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fir'.
+Computing hashes of 59 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+Computing hashes of 57 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+<suppressed ~6 debug messages>
+Removed a total of 2 cells.
+
+2.46.13.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fir..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+2.46.13.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fir.
+Performed a total of 0 changes.
+
+2.46.13.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fir'.
+Computing hashes of 57 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+Removed a total of 0 cells.
+
+2.46.13.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.46.13.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fir..
+Removed 0 unused cells and 55 unused wires.
+<suppressed ~1 debug messages>
+
+2.46.13.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fir.
+
+2.46.13.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.46.13.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fir..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+2.46.13.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fir.
+Performed a total of 0 changes.
+
+2.46.13.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fir'.
+Computing hashes of 57 cells of `\fir'.
+Finding duplicate cells in `\fir'.
+Removed a total of 0 cells.
+
+2.46.13.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.46.13.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fir..
+
+2.46.13.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fir.
+
+2.46.13.16. Finished fast OPT passes. (There is nothing left to do.)
+
+2.46.14. Executing AIGMAP pass (map logic to AIG).
+Module fir: replaced 1244 cells with 7499 new cells, skipped 1154 cells.
+  replaced 3 cell types:
+      31 $_MUX_
+     403 $_OR_
+     810 $_XOR_
+  not replaced 5 cell types:
+     827 $_AND_
+       7 $_NOT_
+     272 TRELLIS_FF
+      16 MULT18X18D
+      32 $paramod$838872d5a4bab89607f53482b205c0fd50d8b82e\CCU2C
+
+2.46.14.1. Executing ABC9_OPS pass (helper functions for ABC9).
+
+2.46.14.2. Executing ABC9_OPS pass (helper functions for ABC9).
+
+2.46.14.3. Executing XAIGER2 backend.
+<suppressed ~348 debug messages>
+Extracted 4669 AND gates and 0 wires from module `fir' to a netlist network with 961 inputs and 1173 outputs.
+
+2.46.14.4. Executing ABC9_EXE pass (technology mapping using ABC9).
+
+2.46.14.5. Executing ABC9.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_lut <abc-temp-dir>/input.lut 
+ABC: + read_box <abc-temp-dir>/input.box 
+ABC: + &read <abc-temp-dir>/input.xaig 
+ABC: + &ps 
+ABC: <abc-temp-dir>/input : i/o =    865/    885  and =    2901  lev =   24 (   1.48)  mem = 0.07 MB  box = 32  bb = 0
+ABC: Warning: AIG with boxes has internal fanout in 0 complex flops and 2 carries.
+ABC: + &scorr 
+ABC: Warning: The network is combinational.
+ABC: + &sweep 
+ABC: + &dc2 
+ABC: + &dch -f -r 
+ABC: + &ps 
+ABC: <abc-temp-dir>/input : i/o =    865/    885  and =    2909  lev =   24 (   1.38)  mem = 0.07 MB  ch =   11  box = 31  bb = 0
+ABC: cst =       0  cls =      9  lit =      11  unused =    3847  proof =     0
+ABC: + &if -W 300 -v 
+ABC: K = 7. Memory (bytes): Truth =    0. Cut =   80. Obj =  160. Set =  816. CutMin = no
+ABC: Node =    2909.  Ch =     9.  Total mem =    0.84 MB. Peak cut mem =    0.03 MB.
+ABC: P:  Del = 6114.00.  Ar =    3208.0.  Edge =     3755.  Cut =    49412.  T =     0.01 sec
+ABC: P:  Del = 6114.00.  Ar =    3213.0.  Edge =     3754.  Cut =    49433.  T =     0.01 sec
+ABC: P:  Del = 6114.00.  Ar =    2442.0.  Edge =     4116.  Cut =    93947.  T =     0.03 sec
+ABC: F:  Del = 6114.00.  Ar =    1290.0.  Edge =     3140.  Cut =    65090.  T =     0.02 sec
+ABC: A:  Del = 6114.00.  Ar =    1228.0.  Edge =     2947.  Cut =    66105.  T =     0.02 sec
+ABC: A:  Del = 6114.00.  Ar =    1211.0.  Edge =     2928.  Cut =    68845.  T =     0.02 sec
+ABC: Total time =     0.11 sec
+ABC: + &write -n <abc-temp-dir>/output.aig 
+ABC: + &mfs 
+ABC: + &ps -l 
+ABC: <abc-temp-dir>/input : i/o =    865/    885  and =    7456  lev =   31 (   1.38)  mem = 0.12 MB  box = 31  bb = 0
+ABC: Mapping (K=7)  :  lut =    749  edge =    2838  lev =    7 (0.38)  levB =   26  mem = 0.05 MB
+ABC: LUT = 749 : 2=59 7.9 %  3=328 43.8 %  4=142 19.0 %  5=173 23.1 %  6=26 3.5 %  7=21 2.8 %  Ave = 3.79
+ABC: + &write -n <abc-temp-dir>/output.aig 
+ABC: + &verify -y 
+ABC: Networks are equivalent.  Time =     0.51 sec
+ABC: + &write -n <abc-temp-dir>/output.aig 
+ABC: + time 
+ABC: elapse: 10.19 seconds, total: 10.19 seconds
+
+2.46.14.6. Executing AIGER frontend.
+<suppressed ~10 debug messages>
+Removed 14299 unused cells and 15554 unused wires.
+
+2.46.14.7. Executing ABC_OPS_REINTEGRATE pass (reintegrate ABC mapped design into module).
+ABC RESULTS:              $lut cells:      749
+ABC RESULTS:   $paramod$838872d5a4bab89607f53482b205c0fd50d8b82e\CCU2C cells:       31
+ABC RESULTS:           input signals:      180
+ABC RESULTS:          output signals:        1
+<suppressed ~1751 debug messages>
+Removing temp directory.
+
+2.46.15. Executing TECHMAP pass (map to technology primitives).
+
+2.46.15.1. Executing Verilog-2005 frontend: C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/abc9_unmap.v
+Parsing Verilog input from `C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/abc9_unmap.v' to AST representation.
+Generating RTLIL representation for module `$__DFF_x__$abc9_flop'.
+Generating RTLIL representation for module `$__ABC9_SCC_BREAKER'.
+Generating RTLIL representation for module `$__ABC9_BARRIER'.
+Successfully finished Verilog frontend.
+
+2.46.15.2. Continuing TECHMAP pass.
+Using template $paramod$838872d5a4bab89607f53482b205c0fd50d8b82e\CCU2C for cells of type $paramod$838872d5a4bab89607f53482b205c0fd50d8b82e\CCU2C.
+No more expansions possible.
+<suppressed ~38 debug messages>
+Removed 52 unused cells and 2963 unused wires.
+
+2.47. Executing TECHMAP pass (map to technology primitives).
+
+2.47.1. Executing Verilog-2005 frontend: C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/cells_map_trellis.v
+Parsing Verilog input from `C:\Career\FPGA\oss-cad-suite\bin\../share/yosys/lattice/cells_map_trellis.v' to AST representation.
+Generating RTLIL representation for module `$_DFF_N_'.
+Generating RTLIL representation for module `$_DFF_P_'.
+Generating RTLIL representation for module `$_DFFE_NN_'.
+Generating RTLIL representation for module `$_DFFE_PN_'.
+Generating RTLIL representation for module `$_DFFE_NP_'.
+Generating RTLIL representation for module `$_DFFE_PP_'.
+Generating RTLIL representation for module `$_DFF_NP0_'.
+Generating RTLIL representation for module `$_DFF_NP1_'.
+Generating RTLIL representation for module `$_DFF_PP0_'.
+Generating RTLIL representation for module `$_DFF_PP1_'.
+Generating RTLIL representation for module `$_SDFF_NP0_'.
+Generating RTLIL representation for module `$_SDFF_NP1_'.
+Generating RTLIL representation for module `$_SDFF_PP0_'.
+Generating RTLIL representation for module `$_SDFF_PP1_'.
+Generating RTLIL representation for module `$_DFFE_NP0P_'.
+Generating RTLIL representation for module `$_DFFE_NP1P_'.
+Generating RTLIL representation for module `$_DFFE_PP0P_'.
+Generating RTLIL representation for module `$_DFFE_PP1P_'.
+Generating RTLIL representation for module `$_DFFE_NP0N_'.
+Generating RTLIL representation for module `$_DFFE_NP1N_'.
+Generating RTLIL representation for module `$_DFFE_PP0N_'.
+Generating RTLIL representation for module `$_DFFE_PP1N_'.
+Generating RTLIL representation for module `$_SDFFE_NP0P_'.
+Generating RTLIL representation for module `$_SDFFE_NP1P_'.
+Generating RTLIL representation for module `$_SDFFE_PP0P_'.
+Generating RTLIL representation for module `$_SDFFE_PP1P_'.
+Generating RTLIL representation for module `$_SDFFE_NP0N_'.
+Generating RTLIL representation for module `$_SDFFE_NP1N_'.
+Generating RTLIL representation for module `$_SDFFE_PP0N_'.
+Generating RTLIL representation for module `$_SDFFE_PP1N_'.
+Generating RTLIL representation for module `$_ALDFF_NP_'.
+Generating RTLIL representation for module `$_ALDFF_PP_'.
+Generating RTLIL representation for module `$_ALDFFE_NPN_'.
+Generating RTLIL representation for module `$_ALDFFE_NPP_'.
+Generating RTLIL representation for module `$_ALDFFE_PPN_'.
+Generating RTLIL representation for module `$_ALDFFE_PPP_'.
+Generating RTLIL representation for module `\FD1P3AX'.
+Generating RTLIL representation for module `\FD1P3AY'.
+Generating RTLIL representation for module `\FD1P3BX'.
+Generating RTLIL representation for module `\FD1P3DX'.
+Generating RTLIL representation for module `\FD1P3IX'.
+Generating RTLIL representation for module `\FD1P3JX'.
+Generating RTLIL representation for module `\FD1S3AX'.
+Generating RTLIL representation for module `\FD1S3AY'.
+Generating RTLIL representation for module `\FD1S3BX'.
+Generating RTLIL representation for module `\FD1S3DX'.
+Generating RTLIL representation for module `\FD1S3IX'.
+Generating RTLIL representation for module `\FD1S3JX'.
+Generating RTLIL representation for module `\IFS1P3BX'.
+Generating RTLIL representation for module `\IFS1P3DX'.
+Generating RTLIL representation for module `\IFS1P3IX'.
+Generating RTLIL representation for module `\IFS1P3JX'.
+Generating RTLIL representation for module `\OFS1P3BX'.
+Generating RTLIL representation for module `\OFS1P3DX'.
+Generating RTLIL representation for module `\OFS1P3IX'.
+Generating RTLIL representation for module `\OFS1P3JX'.
+Generating RTLIL representation for module `\IB'.
+Generating RTLIL representation for module `\IBPU'.
+Generating RTLIL representation for module `\IBPD'.
+Generating RTLIL representation for module `\OB'.
+Generating RTLIL representation for module `\OBZ'.
+Generating RTLIL representation for module `\OBZPU'.
+Generating RTLIL representation for module `\OBZPD'.
+Generating RTLIL representation for module `\OBCO'.
+Generating RTLIL representation for module `\BB'.
+Generating RTLIL representation for module `\BBPU'.
+Generating RTLIL representation for module `\BBPD'.
+Generating RTLIL representation for module `\ILVDS'.
+Generating RTLIL representation for module `\OLVDS'.
+Generating RTLIL representation for module `$lut'.
+Successfully finished Verilog frontend.
+
+2.47.2. Continuing TECHMAP pass.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11101000 for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'01101001 for cells of type $lut.
+Using template $paramod$f5c97e291c8b48d9f1b4239d871ab7639e5a24ac$lut for cells of type $lut.
+Using template $paramod$c459c9f8d42117424a0070526e22ab3497eb714a$lut for cells of type $lut.
+Using template $paramod$30fd89a6aa5c25f036359e46b00a649b754897f2$lut for cells of type $lut.
+Using template $paramod$4282def8dbd6df3d1248ad282c629bee684502c2$lut for cells of type $lut.
+Using template $paramod$b0aee34e712dca9aae4ec9bf9a8023e0cd17728f$lut for cells of type $lut.
+Using template $paramod$ec562d66ce3fe8c9be3b5745c9ad809e97cb426d$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'1001 for cells of type $lut.
+Using template $paramod$e885aaada7c2ca9c9e17e3b532f54b7d89d75301$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'01100000 for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'10010110 for cells of type $lut.
+Using template $paramod$5964dec528c7ded1ee9f528024feacf1107270a1$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'10110010 for cells of type $lut.
+Using template $paramod$b7f38b890e655baad663e9cf1495442f24b359a6$lut for cells of type $lut.
+Using template $paramod$bb71bff1269f21262324e9e77ea2b51236b5cf06$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'0001 for cells of type $lut.
+Using template $paramod$39769f34de8b0f9e3feb22e29ab034cc66ad75e8$lut for cells of type $lut.
+Using template $paramod$df226c3ef212ea7bb4598782b603698fc20b1f19$lut for cells of type $lut.
+Using template $paramod$bf0d22492b141397adcabc2e359ee0f860225fa5$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'0110 for cells of type $lut.
+Using template $paramod$0197793f93c6f9eff72ac7cd797143d14e71a958$lut for cells of type $lut.
+Using template $paramod$5829f5d2a4c5757263ee6385c6142d3c7cf9e5be$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'0010 for cells of type $lut.
+Using template $paramod$da2713c92c73b18ab90bcdbd31a49bfa57d791a4$lut for cells of type $lut.
+Using template $paramod$21a9cf1c7cffed4ea7970972274e8bcced7c7005$lut for cells of type $lut.
+Using template $paramod$c786cc44b7d25a111e4b8d5fe84d5d58d5e4f9f8$lut for cells of type $lut.
+Using template $paramod$cf9af2e9d91d583ef3c8cc39626b71d17629172a$lut for cells of type $lut.
+Using template $paramod$48858a0cdda2de6934604a272e0a7e64a67fda48$lut for cells of type $lut.
+Using template $paramod$042595a6bf4a6aa6f33aacfa9ff85e341f13b4fa$lut for cells of type $lut.
+Using template $paramod$510a7340b4f60ca9990f7505cadf24dcdeae0f32$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00000001 for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'10000000 for cells of type $lut.
+Using template $paramod$5c83c80ac467cf9b9d1b6ff93eaa4df25ecdb0be$lut for cells of type $lut.
+Using template $paramod$1253e317deb80510f23399d6df7beb81db121aaf$lut for cells of type $lut.
+Using template $paramod$595b4955041ceff09e28d600fe79275c24ba9878$lut for cells of type $lut.
+Using template $paramod$53a931967d4390280138fe919abce921b83af282$lut for cells of type $lut.
+Using template $paramod$d6ca727e39f31d51d29072e0f33aa09c65e37336$lut for cells of type $lut.
+Using template $paramod$04523ff6ba0e823cfeaa3050d718f1f34df4f4dc$lut for cells of type $lut.
+Using template $paramod$6209efcd2a8395a2da412b39de3a6847c29c7b9b$lut for cells of type $lut.
+Using template $paramod$ab12586370d22486c666bb85f2fb657061e910a9$lut for cells of type $lut.
+Using template $paramod$8bda1f127fa4e8e6a0aed4b4606bbca88d5cdc73$lut for cells of type $lut.
+Using template $paramod$19e85be8832582ba66037a2a4ef62b57dafecdb4$lut for cells of type $lut.
+Using template $paramod$dc483669f98b0bbc6fb883b13f732b464093e03a$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'01001101 for cells of type $lut.
+Using template $paramod$fd904e9e35cfd343a9df248824bd3f1408724879$lut for cells of type $lut.
+Using template $paramod$34374fc854a350cbe582c6793fc8a71ae086042c$lut for cells of type $lut.
+Using template $paramod$f43bf15400946f565ec15cd72d115c6878b68aca$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'01111110 for cells of type $lut.
+Using template $paramod$0d4690069fe2dfddf2f34a209eb228623f986a1e$lut for cells of type $lut.
+Using template $paramod$3fbf9e179448527cc5870685155541058c0f9f7a$lut for cells of type $lut.
+Using template $paramod$f8500a74078c92a0a119490c0bf7bec072a033ab$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00110001 for cells of type $lut.
+Using template $paramod$cdc8b192537f3199fa12c5703355fdbedd9aac88$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11100001 for cells of type $lut.
+Using template $paramod$ef14303192218c8dd28cb97c03357085cb7c4d4d$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11100011 for cells of type $lut.
+Using template $paramod$3f6fe0730f7978b946a57d55a78e206b053e637b$lut for cells of type $lut.
+Using template $paramod$966f1484cf15b1fc307a1a017287f76284e1ddc0$lut for cells of type $lut.
+Using template $paramod$868427562418b5dc988caeac6a54689ec9c9025e$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'01110001 for cells of type $lut.
+Using template $paramod$b2077130d89736f5191d0d24f7f6ffd3bddb0a2d$lut for cells of type $lut.
+Using template $paramod$ee55d4d1d1d7325f58dbdbfce0ec75c463d4291c$lut for cells of type $lut.
+Using template $paramod$445125b51e3f5f5c31afe041d47670f5e1dccb4e$lut for cells of type $lut.
+Using template $paramod$e79abcb9e4ae124b146a277d7b9944dc252a49f1$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00110110 for cells of type $lut.
+Using template $paramod$cd8975dc11fa0a0f43767c66f462c08cafafa82c$lut for cells of type $lut.
+Using template $paramod$f6e115078a61c3c7299f2de90329ae407b391748$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00101011 for cells of type $lut.
+Using template $paramod$0ab913d8510e07fd926ab87b6be3e3f37fc32099$lut for cells of type $lut.
+Using template $paramod$e6c2f84b29bee64f450d97e51b4fe307777f0652$lut for cells of type $lut.
+Using template $paramod$5faacbb4e0da1a9f70303000fcabb02a207b6d84$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00010111 for cells of type $lut.
+Using template $paramod$45bc8a035811672fb24512b03898abf475979d07$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'0100 for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'01000001 for cells of type $lut.
+Using template $paramod$9798dc7b835de63a1443e7bcdee66539bde35d8f$lut for cells of type $lut.
+Using template $paramod$70caebf95fbec04450dae01afa04dcdc90c06754$lut for cells of type $lut.
+Using template $paramod$3fd12db03aeee29b04c450792ea328ef1bb1f18d$lut for cells of type $lut.
+Using template $paramod$f0f672695bea397a3f8eff8910d6de8ea9a5d57c$lut for cells of type $lut.
+Using template $paramod$fad4f5bd00dd14d304919197a0e1f3afe123544f$lut for cells of type $lut.
+Using template $paramod$718208d0d7c444e4924e09c40d40e7ac2bd4dfe6$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'1000 for cells of type $lut.
+Using template $paramod$7ef1ef525d09737bac8c1cb910238929cb4b2cf6$lut for cells of type $lut.
+Using template $paramod$0e61177c7beb2862bb3be1cd3cb0fcafd8edbf78$lut for cells of type $lut.
+Using template $paramod$5b13d2ee598c87cdbe912286a35c6fd102e2087c$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'10100011 for cells of type $lut.
+Using template $paramod$69f20e0703606f2ffd2ee27cd26f815bd5eeb6e9$lut for cells of type $lut.
+Using template $paramod$5e2e03ea07c1e9302ca8b36d485422c4a64133cf$lut for cells of type $lut.
+Using template $paramod$7620e2ea3b1107103ff0047f9f64075ad050d3df$lut for cells of type $lut.
+Using template $paramod$d04448acbf27092b2b78e72c90465e35168b30fd$lut for cells of type $lut.
+Using template $paramod$655782bc30c333f93ae53797f6b67d2405425642$lut for cells of type $lut.
+Using template $paramod$2f032166d09585e2c09f531bf2c8890145050014$lut for cells of type $lut.
+Using template $paramod$5fffcb5475c544896988dbeaa2c569c42513e669$lut for cells of type $lut.
+Using template $paramod$5cd8b6c31de416add0f6ad5b7e867af172a7d4d7$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00011110 for cells of type $lut.
+Using template $paramod$f55bb0d24926302d9cd582f3955a94e333e96c21$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00000110 for cells of type $lut.
+Using template $paramod$2bcc195acfc727e63585145341829e9672ae5148$lut for cells of type $lut.
+Using template $paramod$3d946e7e3c565c27848a970bb6869329b656a164$lut for cells of type $lut.
+Using template $paramod$ed4ff1bf057aa63709b85c8d935cf61c71c99479$lut for cells of type $lut.
+Using template $paramod$610895a8fdbf27a4d2da55f6513bb969354802ea$lut for cells of type $lut.
+Using template $paramod$704cad882e2bedddf5c55ef18de55c67afe1e0ec$lut for cells of type $lut.
+Using template $paramod$3fa0978c053e5db6dc97d81aa774e47aa45907e6$lut for cells of type $lut.
+Using template $paramod$34e3b3cc8e7773374e99fcd19cc35d765061cdf1$lut for cells of type $lut.
+Using template $paramod$e24a2319d92d9c5f02d94fa6d036ed28ccb6f53a$lut for cells of type $lut.
+Using template $paramod$456d59706a6b79f30784d135401df0094470c74c$lut for cells of type $lut.
+Using template $paramod$5be55566e5366932eb0c9af2a4aaca94c1a06361$lut for cells of type $lut.
+Using template $paramod$f05d4b8888c79762c43743d193b4196209b4613e$lut for cells of type $lut.
+Using template $paramod$5c0bbaea6d4087486ae86b8394553f832fbbf8c3$lut for cells of type $lut.
+Using template $paramod$975817b14e428934970c836668538a3bbe3dd485$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00001110 for cells of type $lut.
+Using template $paramod$dec023e2f0690ec6efd7fd1746635781fffc30ed$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'10001110 for cells of type $lut.
+Using template $paramod$a5c283f5b635867340d7594f3b287ba29b76b7a3$lut for cells of type $lut.
+Using template $paramod$1f1dff5608086779dfcd9fc13766b48246f9bb9f$lut for cells of type $lut.
+Using template $paramod$74279ec54540a036f19ac9a3e8a60146e9539c0f$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'01001000 for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00010011 for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'1110 for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00101111 for cells of type $lut.
+Using template $paramod$c508ffccf3cb0d44491eb1a488b3e92b1375f011$lut for cells of type $lut.
+Using template $paramod$fbc8171ed21ee963e7bfb21be804ad96cf6c37da$lut for cells of type $lut.
+Using template $paramod$9b03d9adf10c3e0e6feeff9eb1d291795817839a$lut for cells of type $lut.
+Using template $paramod$f3d61162ae96bf57c7a3ced00299ee3aa3ae2194$lut for cells of type $lut.
+Using template $paramod$1606a8ca8a3db5fcf0af03243b546613520d6f71$lut for cells of type $lut.
+Using template $paramod$297702948bc0899abb2f390cb17c3a0f770f1c04$lut for cells of type $lut.
+No more expansions possible.
+<suppressed ~2218 debug messages>
+
+2.48. Executing OPT_LUT_INS pass (discard unused LUT inputs).
+Optimizing LUTs in fir.
+  Optimizing lut $abc$23089$lut$aiger23088$4028.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$4028.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut3 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$4576.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut3 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$4576.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut5 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$4576.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut6 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$4576.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut7 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$4298.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$4298.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut3 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$6000.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$6000.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut3 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$6000.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut5 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$6000.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut7 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$7121.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut3 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$3794.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut2 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$3794.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut3 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$3794.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut4 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$3794.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut5 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$3794.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut7 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$6216.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$6216.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut3 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$6216.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut5 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$6216.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut6 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$6216.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut7 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$5090.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$5090.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut3 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$5090.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut5 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$5090.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut6 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$5090.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut7 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$4371.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut3 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$4371.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut5 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$4371.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut7 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$7575.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut2 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$7575.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut3 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$7575.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut4 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$7575.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut5 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$7575.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut6 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$7575.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut7 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$6513.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$6513.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut3 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$6513.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut5 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$6513.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut6 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$6513.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut7 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$6577.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$6577.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut3 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$6577.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut5 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$6577.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut7 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$5643.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut3 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$5643.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut5 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$5643.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut6 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$5643.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut7 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$6832.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut3 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$6832.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut5 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$6832.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut6 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$6832.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut7 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$6467.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut3 (4 -> 2)
+  Optimizing lut $abc$23089$lut$aiger23088$4841.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut3 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$4841.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut5 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$4841.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut6 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$4841.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut7 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$4795.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$4795.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut3 (4 -> 2)
+  Optimizing lut $abc$23089$lut$aiger23088$4531.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut3 (4 -> 2)
+  Optimizing lut $abc$23089$lut$aiger23088$5044.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut3 (4 -> 2)
+  Optimizing lut $abc$23089$lut$aiger23088$5347.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut3 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$5347.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut5 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$5347.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut6 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$5347.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut7 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$3547.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut2 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$3547.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut3 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$3547.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut4 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$3547.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut5 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$3547.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut7 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$3502.genblk1.genblk1.genblk1.genblk1.genblk1.lut1 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$6296.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut3 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$6296.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut5 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$6296.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut7 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$5936.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$5936.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut3 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$5936.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut5 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$5936.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut6 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$5936.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut7 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$5890.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$5890.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut3 (4 -> 2)
+  Optimizing lut $abc$23089$lut$aiger23088$5723.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut3 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$5723.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut5 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$5723.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut7 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$6726.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$3310.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut2 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$5411.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut3 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$5411.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut5 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$5411.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut7 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$5301.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut3 (4 -> 2)
+  Optimizing lut $abc$23089$lut$aiger23088$5090.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$4243.genblk1.genblk1.genblk1.genblk1.genblk1.lut1 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$5411.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$3547.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$6726.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$4576.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$3794.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$5347.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$4576.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$7121.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$5301.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$3276.genblk1.genblk1.genblk1.genblk1.genblk1.lut1 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$5842.genblk1.genblk1.genblk1.genblk1.genblk1.lut0 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$6216.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$6513.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$6296.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$5643.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$4371.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$5550.genblk1.genblk1.genblk1.genblk1.genblk1.lut0 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$5936.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$5643.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$5723.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$6832.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$6832.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$6467.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$5044.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$4085.genblk1.genblk1.genblk1.genblk1.genblk1.lut1 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$4841.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$4841.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$5347.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$4531.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$6419.genblk1.genblk1.genblk1.genblk1.genblk1.lut0 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$1331.genblk1.genblk1.genblk1.genblk1.genblk1.lut0 (4 -> 3)
+  Optimizing lut $abc$23089$lut$aiger23088$3310.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1 (4 -> 0)
+  Optimizing lut $abc$23089$lut$aiger23088$6123.genblk1.genblk1.genblk1.genblk1.genblk1.lut0 (4 -> 0)
+  Optimizing lut $auto$abc_ops_reintegrate.cc:772:reintegrate$23112.genblk1.genblk1.genblk1.genblk1.genblk1.lut1 (4 -> 2)
+  Optimizing lut $auto$abc_ops_reintegrate.cc:772:reintegrate$23110.genblk1.genblk1.genblk1.genblk1.genblk1.lut1 (4 -> 2)
+Removed 0 unused cells and 1914 unused wires.
+
+2.49. Executing AUTONAME pass.
+Renamed 3246 objects in module fir.
+<suppressed ~3246 debug messages>
+
+2.50. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `fir'. Setting top module to fir.
+
+2.50.1. Analyzing design hierarchy..
+Top module:  \fir
+
+2.50.2. Analyzing design hierarchy..
+Top module:  \fir
+Removed 0 unused modules.
+
+2.51. Printing statistics.
+
+=== fir ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1404 wires
+     3449 wire bits
+     1404 public wires
+     3449 public wire bits
+        3 ports
+       33 port bits
+       16 cells
+       16   MULT18X18D
+     1848 submodules
+       31   CCU2C
+       89   L6MUX21
+     1147   LUT4
+      309   PFUMX
+      272   TRELLIS_FF
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+       16 fir
+
+        +----------Count including submodules.
+        | 
+     1404 wires
+     3449 wire bits
+     1404 public wires
+     3449 public wire bits
+        3 ports
+       33 port bits
+        - memories
+        - memory bits
+        - processes
+       16 cells
+       16   MULT18X18D
+     1848 submodules
+       31   CCU2C
+       89   L6MUX21
+     1147   LUT4
+      309   PFUMX
+      272   TRELLIS_FF
+
+2.52. Executing CHECK pass (checking for obvious problems).
+Checking module fir...
+Found and reported 0 problems.
+
+2.53. Executing JSON backend.
+
+End of script. Logfile hash: 5e27995931
+Yosys 0.71+243 (git sha1 f67048a5f, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+Time spent: 1% 27x opt_expr (0 sec), 1% 21x read_verilog (0 sec), ...
