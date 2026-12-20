@@ -6,8 +6,9 @@ use std.env.all;
 
 entity tb_fir is
   generic (
-    IN_FILE  : string := "tb/vectors/input.txt";
-    EXP_FILE : string := "tb/vectors/expected.txt"
+    IN_FILE  : string  := "tb/vectors/input.txt";
+    EXP_FILE : string  := "tb/vectors/expected.txt";
+    LAT      : integer := 6    -- pipeline latency: 1 for v1 (simple), 6 for v2 (pipelined)
   );
 end entity;
 
@@ -80,23 +81,27 @@ begin
       din <= to_signed(x(n), 16);
       wait until rising_edge(clk);   -- this edge captures x(n)
       wait for 1 ns;                 -- let dout settle
-      if n >= 1 then
-        check(n - 1);                -- dout now holds the result for x(n-1)
+      if n >= LAT then
+        check(n - LAT);              -- dout now holds the result for x(n-LAT)
       end if;
     end loop;
 
-    -- 3. one more clock to flush out the last result
-    din <= (others => '0');
-    wait until rising_edge(clk);
-    wait for 1 ns;
-    check(n_in - 1);
+    -- 3. keep clocking for LAT more cycles to flush out the last results
+    for n in n_in to n_in + LAT - 1 loop
+      din <= (others => '0');
+      wait until rising_edge(clk);
+      wait for 1 ns;
+      check(n - LAT);
+    end loop;
 
     -- 4. verdict
     if errors = 0 then
-      report "PASS: all " & integer'image(n_in) & " outputs match";
+      report "PASS: all " & integer'image(n_in) &
+             " outputs match (LAT = " & integer'image(LAT) & ")";
       finish;
     else
-      report "FAIL: " & integer'image(errors) & " mismatches"
+      report "FAIL: " & integer'image(errors) &
+             " mismatches (LAT = " & integer'image(LAT) & ")"
         severity failure;
     end if;
     wait;
