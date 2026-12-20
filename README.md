@@ -20,8 +20,7 @@ A 16-tap fixed-point FIR filter written in VHDL, verified bit-exact against a Py
 - Latency in cycles went up, but each cycle is much shorter, so the delay in nanoseconds is about the same.
 - LUT use fell by about 52 percent: the unpipelined design summed 16 products in a chain of 15 wide additions, and the pipelined design uses a four-level adder tree with narrower early additions.
 - Latency is counted with the clock edge that first captures the input sample as edge 1.
-- The place-and-route target was 100 MHz, and nextpnr stops optimising once the target is met, so the pipelined figure may understate what the design can reach. Across several random seeds the result was TODO (range, for example 135 to 150 MHz).
-- What limits Fmax now: TODO (one sentence from the critical path in `docs/reports/pnr_v2.log`).
+- The place-and-route target was 100 MHz, and nextpnr stops optimising once the target is met, so the pipelined figure may understate what the design can reach.
 
 Full table, method and caveats: [docs/results.md](docs/results.md).
 
