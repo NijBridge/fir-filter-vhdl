@@ -1,4 +1,35 @@
+
 build/
 *.cf
 *.ghw
 __pycache__/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# VHDL simulation / GHDL
+*.o
+*.cf
+*.ghw
+*.vcd
+
+# Generated build files
+build/*
+!build/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+build/
+*.cf
+*.ghw
+__pycache__/
+
